@@ -41,6 +41,14 @@
 
     .intro{background:var(--deep)}.intro-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:330px minmax(0,1fr);gap:clamp(34px,6vw,84px);align-items:center}.portrait-wrap{display:grid;gap:18px;justify-items:start}.portrait{width:210px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;border:1px solid var(--line-strong);box-shadow:0 18px 70px rgba(0,0,0,.38);background:var(--panel)}.portrait img{height:100%}.portrait-note{max-width:280px;color:var(--cream-faint);font-size:11px;line-height:1.8;text-transform:uppercase;letter-spacing:.18em}.intro-copy h2{font-size:clamp(36px,5vw,66px)}.intro-copy p{max-width:800px;margin-top:18px;color:var(--cream-soft);line-height:1.9;font-size:15px}
 
+    /* Compact editorial recognition within the About biography */
+    .intro-press-note{max-width:800px;margin-top:28px;padding:19px 22px;border-left:2px solid var(--gold);background:rgba(244,238,229,.045)}
+    .intro-press-note .press-label{margin:0 0 8px;color:var(--gold);font-size:10px;letter-spacing:.26em;text-transform:uppercase}
+    .intro-press-note h3{font-size:clamp(23px,2.4vw,30px);line-height:1.15}
+    .intro-press-note p.press-detail{margin-top:9px;font-size:13px;line-height:1.7;color:var(--cream-soft)}
+    .intro-press-note a{display:inline-block;margin-top:10px;color:var(--gold-light);font-size:12px;line-height:1.6;text-underline-offset:4px}
+    .intro-press-note a:hover{color:var(--cream)}
+
     .proof-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#100e0b}.proof-strip div{min-height:92px;padding:20px;text-align:center;border-right:1px solid var(--line);color:var(--cream-faint);font-size:10px;letter-spacing:.22em;text-transform:uppercase}.proof-strip strong{display:block;margin-bottom:5px;color:var(--cream);font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:300;letter-spacing:.02em;text-transform:none}
 
 
@@ -182,6 +190,12 @@
         <p>Dan Sproul is a fine art photographer and mixed media artist based in Lima, Ohio. His work is driven by a fascination with atmosphere, place, and the emotional connection people feel to landscapes.</p>
         <p>Over the years he has photographed throughout the United States, from Alaska and the Rocky Mountains to the Pacific Coast, Great Lakes, Appalachian forests, waterfalls, wildlife habitats, and quiet rural landscapes.</p>
         <p>The goal is simple: create artwork that helps people bring a sense of calm, memory, and connection to nature into the spaces where they live and work.</p>
+        <aside class="intro-press-note" aria-labelledby="scribe-press-heading">
+          <p class="press-label">In the Press</p>
+          <h3 id="scribe-press-heading">Featured in <em>The Scribe</em> — December 2026</h3>
+          <p class="press-detail">Dan’s nature and landscape photography was featured in a two-page profile in the December 2026 issue of <em>The Scribe</em>, an Ohio arts publication.</p>
+          <a href="https://the-scribe.org/read-immersive.php?file=The+Scribe+34th+Edition.pdf" target="_blank" rel="noopener noreferrer" aria-label="Read Dan Sproul's feature on pages 10 and 11 of The Scribe December 2026 edition">Read the feature · pages 10–11 &rarr;</a>
+        </aside>
       </div>
     </div>
   </section>
