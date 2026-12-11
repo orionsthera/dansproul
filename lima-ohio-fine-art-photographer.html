@@ -247,7 +247,8 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
 @media(max-width:800px){.local-gift-feature-inner{grid-template-columns:1fr;padding:26px;gap:25px}.local-gift-options{grid-template-columns:1fr}}
 
 </style>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -345,9 +346,6 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
       "hasPart": [
         {
           "@id": "https://dsproul.com/lima-ohio-fine-art-photographer.html#featured-local-artwork"
-        },
-        {
-          "@id": "https://dsproul.com/lima-northwest-ohio-service-area-map.jpeg#image"
         }
       ]
     },
@@ -508,7 +506,7 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
           "name": "United States"
         }
       ],
-      "priceRange": "$$",
+      "priceRange": "$",
       "description": "Fine art nature and landscape photography by Lima, Ohio photographer Dan Sproul, including original Northwest Ohio scenes and national artwork for homes, offices, healthcare spaces, hospitality interiors, local businesses, collectors, and designer projects.",
       "sameAs": [
         "https://dansproul.com",
@@ -902,20 +900,27 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
           }
         }
       ]
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://dsproul.com/lima-northwest-ohio-service-area-map.jpeg#image",
-      "contentUrl": "https://dsproul.com/lima-northwest-ohio-service-area-map.jpeg",
-      "name": "Lima and Northwest Ohio service area map for Dan Sproul Fine Art Photography",
-      "caption": "Graphic map showing Lima, Ohio and nearby Northwest Ohio communities served by Dan Sproul Fine Art Photography.",
-      "creator": {
-        "@id": "https://dsproul.com/#dan-sproul"
-      },
-      "creditText": "Dan Sproul Fine Art Photography"
     }
   ]
-}</script>
+}
+</script>
+<style id="lima-local-gallery-refresh">
+#local-lima-ohio-artwork{scroll-margin-top:86px;padding-block:clamp(30px,5vw,60px)}
+#local-lima-ohio-artwork .section-head{margin-bottom:clamp(18px,3vw,32px)}
+#local-lima-ohio-artwork .local-artwork-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+#local-lima-ohio-artwork .local-artwork-card{grid-column:span 2}
+#local-lima-ohio-artwork .local-artwork-card:nth-child(4){grid-column:2 / span 2}
+#local-lima-ohio-artwork .local-artwork-card img{display:block;aspect-ratio:4/3;object-fit:cover}
+#local-lima-ohio-artwork .local-artwork-card-copy span{font-size:.68rem;line-height:1.35}
+#serving-lima-northwest-ohio .lima-service-map{display:grid;align-content:center;gap:12px;min-height:0;padding:clamp(12px,3vw,28px);background:#1a201b}
+.lima-service-map svg{display:block;width:100%;height:auto;max-width:620px;margin-inline:auto}
+.lima-service-map figcaption{color:#dfd1bb;text-align:center;font-size:.78rem;line-height:1.4}
+@media(max-width:680px){
+ #local-lima-ohio-artwork .local-artwork-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #local-lima-ohio-artwork .local-artwork-card,#local-lima-ohio-artwork .local-artwork-card:nth-child(4){grid-column:auto}
+ #local-lima-ohio-artwork .local-artwork-card:first-child{grid-column:1 / -1}
+}
+</style>
 </head>
 <body>
 <nav class="site-nav-standard" aria-label="Primary navigation">
@@ -929,11 +934,57 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
   <div class="hero-content">
     <p class="eyebrow">Lima, Ohio · Northwest Ohio · Fine Art Photography</p>
     <h1>Fine art nature and landscape photographer in <em>Lima, Ohio</em></h1>
-    <p class="hero-copy">Dan Sproul is a Lima-based fine art photographer creating atmospheric nature, landscape, wildlife, and travel photography from Northwest Ohio and across America. Explore original artwork for homes, businesses, healthcare, hospitality, and collectors—with personal guidance on artwork, size, framing, and placement.</p>
+    <p class="hero-copy">Original nature and landscape photography from Lima, Northwest Ohio, and across America. Shop fine-art prints or get personal help choosing a size and frame.</p>
     <div class="hero-ctas"><a class="btn btn-solid" href="#local-lima-ohio-artwork">Explore Lima Photography</a><a class="btn btn-out" href="#local-direct-ordering">Get Artwork Guidance</a></div>
     <div class="local-tags"><span>Lima Ohio Fine Art Photographer</span><span>Northwest Ohio Landscape Photography</span><span>Original Nature Artwork</span><span>Prints Ship Worldwide</span></div>
   </div>
 </header>
+
+<section class="local-artwork-grid-section" id="local-lima-ohio-artwork">
+  <div class="section-head">
+    <div>
+      <p class="section-label">Photographed Here in Northwest Ohio</p>
+      <h2 class="section-title">Original <em>Lima and Allen County photography</em></h2>
+    </div>
+    <p class="section-sub">Misty sunrises, rural roads, and changing light from the places I return to around Lima. Each photograph is available as a fine-art print.</p>
+  </div>
+
+  <div class="local-artwork-grid">
+    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-kayaker-on-a-misty-lake-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
+      <img src="golden-sunrise-kayaker-on-a-misty-lake-in-lima-ohio-dan-sproul.jpg" alt="Kayaker on a misty lake at golden sunrise in Lima Ohio by Dan Sproul" loading="eager" decoding="async">
+      <div class="local-artwork-card-copy"><h3>Morning Kayaker</h3><span>Misty Lake · View Print →</span><p class="local-field-note"><strong>Field note:</strong> A spontaneous Ottawa Metro Park moment captured after sunrise when a kayaker crossed the mist and completed the composition.</p></div>
+    </a>
+
+    <a class="local-artwork-card" href="https://dansproul.com/featured/allen-county-ohio-barn-black-and-white-dan-sproul.html" target="_blank" rel="noopener">
+      <img src="allen-county-ohio-barn-black-and-white-dan-sproul.jpg" alt="Allen County Ohio bicentennial barn black and white artwork by Dan Sproul" loading="lazy" decoding="async">
+      <div class="local-artwork-card-copy"><h3>Allen County Barn</h3><span>Black &amp; White · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Created along a rural Allen County road, using black and white to emphasize the barn’s geometry, weathering, and local history.</p></div>
+    </a>
+
+    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-over-a-wildflower-meadow-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
+      <img src="golden-sunrise-over-a-wildflower-meadow-in-lima-ohio-dan-sproul.jpg" alt="Golden sunrise over a wildflower meadow in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
+      <div class="local-artwork-card-copy"><h3>Wildflower Meadow</h3><span>Golden Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Photographed near Lima as early sunlight spread across the meadow and revealed the warm summer color.</p></div>
+    </a>
+
+    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-along-a-misty-lakeside-path-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
+      <img src="golden-sunrise-along-a-misty-lakeside-path-in-lima-ohio-dan-sproul.jpg" alt="Golden sunrise along a misty lakeside path in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
+      <div class="local-artwork-card-copy"><h3>Lakeside Path</h3><span>Golden Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Photographed while walking back from the lake as low morning light reached the mist and the edge of the path.</p></div>
+    </a>
+
+    <a class="local-artwork-card" href="https://dansproul.com/featured/misty-sunrise-over-the-lake-dock-at-ottawa-metro-park-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
+      <img src="misty-sunrise-over-the-lake-dock-at-ottawa-metro-park-lima-ohio-dan-sproul.jpg" alt="Misty sunrise over the lake dock at Ottawa Metro Park in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
+      <div class="local-artwork-card-copy"><h3>Ottawa Metro Dock</h3><span>Misty Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Made before sunrise at Ottawa Metro Park, when the dock, still water, and early fog created a quiet layered scene.</p></div>
+    </a>
+  </div>
+
+  <div class="local-artwork-advisor">
+    <div>
+      <h3>Not sure which artwork fits your space?</h3>
+      <p>Use the Art Advisor for personalized recommendations based on your room, wall size, style, and preferred atmosphere—or send a room photo for direct help narrowing the options.</p>
+    </div>
+    <a class="btn btn-solid" href="art-advisor.html">Use the Art Advisor</a>
+  </div>
+</section>
+
 <div class="trust-strip">
   <div class="trust-item"><p class="trust-k">Based In</p><p class="trust-v">Lima, Ohio</p></div>
   <div class="trust-item"><p class="trust-k">Specializing In</p><p class="trust-v">Nature, landscape, wildlife, travel</p></div>
@@ -947,16 +998,12 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
       <h2>Rooted in Northwest Ohio. Inspired by landscapes across America.</h2>
       <div class="authority-points" aria-label="Dan Sproul photography experience">
         <div class="authority-point"><strong>48 States</strong><span>Photographed across the United States</span></div>
-        <div class="authority-point"><strong>8,500+ Images</strong><span>Nature, landscape, wildlife, travel, and mixed media</span></div>
-        <div class="authority-point"><strong>Lima Based</strong><span>Firsthand work from Allen County and Northwest Ohio</span></div>
         <div class="authority-point"><strong>Residential + Commercial</strong><span>Artwork for homes, businesses, healthcare, and hospitality</span></div>
       </div>
     </div>
     <div>
-      <p>Based in Lima, Ohio, Dan Sproul has photographed landscapes, wildlife, coastlines, mountains, and quiet natural moments throughout 48 states while continuing to document the overlooked beauty of Lima, Allen County, and Northwest Ohio.</p>
-      <p>His local work is shaped by firsthand experience photographing Ottawa Metro Park, Lima-area lakes, rural Allen County, wildlife, farms, fog, changing seasons, and the subtle light that gives Northwest Ohio its character. The broader portfolio brings that same patient, atmospheric approach to national parks, mountain regions, coastlines, and historic places across America.</p>
-      <p>Dan’s photography and mixed-media artwork are available for collectors, homes, offices, healthcare environments, hospitality interiors, senior living communities, and designer projects. Local buyers can also receive direct help with artwork selection, scale, framing, and presentation.</p>
-      <p class="specialty-note"><strong>Specialization:</strong> Dan focuses on fine-art nature, landscape, wildlife, travel, and mixed-media artwork rather than portrait, wedding, or senior photography.</p>
+      <p>I’m Dan, a Lima-based fine-art photographer. I keep coming back to Ottawa Metro Park and the rural roads of Allen County for the fog, wildlife, and changing light close to home. I bring the same approach to the landscapes I photograph around the country.</p>
+      <p>I make nature, landscape, and wildlife artwork for homes and professional interiors. For help choosing a print, I can suggest sizes, framing, and artwork that fits your space.</p>
       <div class="intro-links"><a href="lima-ohio-gifts.html">Lima Ohio Gifts</a><a href="ohio-nature-photography-prints.html">Ohio Nature Photography</a><a href="best-sellers.html">Best Sellers</a><a href="about-dan-sproul.html">About Dan</a><a href="for-designers.html">For Designers</a><a href="art-advisor.html">Art Advisor</a></div>
     </div>
   </div>
@@ -1026,51 +1073,6 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
   <p class="local-installation-note">These are digital placement previews, not photographs of completed local installations. Ask Dan about artwork options for your Lima or Northwest Ohio home or business.</p>
 </section>
 
-<section class="local-artwork-grid-section" id="local-lima-ohio-artwork">
-  <div class="section-head">
-    <div>
-      <p class="section-label">Photographed Here in Northwest Ohio</p>
-      <h2 class="section-title">Original <em>Lima and Allen County photography</em></h2>
-    </div>
-    <p class="section-sub">These images were created through firsthand fieldwork at Ottawa Metro Park, across Allen County, and in nearby Northwest Ohio landscapes. Each is available as finished wall art, but the collection also documents the atmosphere, wildlife, rural character, and changing light of the place Dan calls home.</p>
-  </div>
-
-  <div class="local-artwork-grid">
-    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-over-a-wildflower-meadow-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
-      <img src="golden-sunrise-over-a-wildflower-meadow-in-lima-ohio-dan-sproul.jpg" alt="Golden sunrise over a wildflower meadow in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
-      <div class="local-artwork-card-copy"><h3>Wildflower Meadow</h3><span>Golden Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Photographed near Lima as early sunlight spread across the meadow and revealed the warm summer color.</p></div>
-    </a>
-
-    <a class="local-artwork-card" href="https://dansproul.com/featured/allen-county-ohio-barn-black-and-white-dan-sproul.html" target="_blank" rel="noopener">
-      <img src="allen-county-ohio-barn-black-and-white-dan-sproul.jpg" alt="Allen County Ohio bicentennial barn black and white artwork by Dan Sproul" loading="lazy" decoding="async">
-      <div class="local-artwork-card-copy"><h3>Allen County Barn</h3><span>Black &amp; White · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Created along a rural Allen County road, using black and white to emphasize the barn’s geometry, weathering, and local history.</p></div>
-    </a>
-
-    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-kayaker-on-a-misty-lake-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
-      <img src="golden-sunrise-kayaker-on-a-misty-lake-in-lima-ohio-dan-sproul.jpg" alt="Kayaker on a misty lake at golden sunrise in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
-      <div class="local-artwork-card-copy"><h3>Morning Kayaker</h3><span>Misty Lake · View Print →</span><p class="local-field-note"><strong>Field note:</strong> A spontaneous Ottawa Metro Park moment captured after sunrise when a kayaker crossed the mist and completed the composition.</p></div>
-    </a>
-
-    <a class="local-artwork-card" href="https://dansproul.com/featured/golden-sunrise-along-a-misty-lakeside-path-in-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
-      <img src="golden-sunrise-along-a-misty-lakeside-path-in-lima-ohio-dan-sproul.jpg" alt="Golden sunrise along a misty lakeside path in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
-      <div class="local-artwork-card-copy"><h3>Lakeside Path</h3><span>Golden Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Photographed while walking back from the lake as low morning light reached the mist and the edge of the path.</p></div>
-    </a>
-
-    <a class="local-artwork-card" href="https://dansproul.com/featured/misty-sunrise-over-the-lake-dock-at-ottawa-metro-park-lima-ohio-dan-sproul.html" target="_blank" rel="noopener">
-      <img src="misty-sunrise-over-the-lake-dock-at-ottawa-metro-park-lima-ohio-dan-sproul.jpg" alt="Misty sunrise over the lake dock at Ottawa Metro Park in Lima Ohio by Dan Sproul" loading="lazy" decoding="async">
-      <div class="local-artwork-card-copy"><h3>Ottawa Metro Dock</h3><span>Misty Sunrise · View Print →</span><p class="local-field-note"><strong>Field note:</strong> Made before sunrise at Ottawa Metro Park, when the dock, still water, and early fog created a quiet layered scene.</p></div>
-    </a>
-  </div>
-
-  <div class="local-artwork-advisor">
-    <div>
-      <h3>Not sure which artwork fits your space?</h3>
-      <p>Use the Art Advisor for personalized recommendations based on your room, wall size, style, and preferred atmosphere—or send a room photo for direct help narrowing the options.</p>
-    </div>
-    <a class="btn btn-solid" href="art-advisor.html">Use the Art Advisor</a>
-  </div>
-</section>
-
 <section class="local-gift-feature" id="lima-ohio-gifts">
   <div class="local-gift-feature-inner">
     <div>
@@ -1111,8 +1113,8 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
 <section class="region-section region-feature" id="serving-lima-northwest-ohio">
   <div class="region-feature-head">
     <p class="section-label">Serving Lima &amp; Northwest Ohio</p>
-    <h2 class="section-title">A regional photographer with <em>local roots</em></h2>
-    <p class="section-sub">Dan is based in Lima and works with collectors, homeowners, businesses, healthcare facilities, hospitality projects, and interior designers throughout Northwest Ohio and nearby communities.</p>
+    <h2 class="section-title">Local roots. <em>Regional reach.</em></h2>
+    <p class="section-sub">Fine-art photography, print guidance, and artwork selection from Lima to communities across Northwest Ohio.</p>
   </div>
 
   <div class="region-feature-card">
@@ -1120,8 +1122,7 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
       <div>
         <p class="eyebrow">Northwest Ohio Coverage</p>
         <h3>Lima is home. The work reaches across the region.</h3>
-        <p>Dan’s local photography centers on Lima, Allen County, Ottawa Metro Park, rural Northwest Ohio, and the landscapes and communities surrounding them. Regional buyers can choose locally connected artwork or draw from a much wider national portfolio photographed throughout 48 states.</p>
-        <p>For larger homes, offices, healthcare settings, hospitality interiors, and public-facing spaces, Dan can help build a cohesive selection that feels connected to place without becoming overly themed.</p>
+        <p>Start with artwork from Lima and Allen County, or choose from my wider portfolio. I can help you select one print for your home or a coordinated set for a business or design project.</p>
       </div>
       <div class="region-service-list" aria-label="Regional photography and artwork services">
         <span>Original Lima and Allen County photography</span>
@@ -1132,8 +1133,32 @@ html{scroll-behavior:smooth}body{background:var(--charcoal);color:var(--text);fo
       <div class="hero-ctas"><a class="btn btn-solid" href="mailto:dan@dsproul.com?subject=Northwest%20Ohio%20Fine%20Art%20Inquiry">Contact Dan</a><a class="btn btn-out" href="ohio-nature-photography-prints.html">Explore Ohio Photography</a></div>
     </div>
 
-    <figure class="region-map-image">
-      <img src="lima-northwest-ohio-service-area-map.jpeg" alt="Graphic map showing Lima, Ohio and the Northwest Ohio service area for fine art photographer Dan Sproul." loading="lazy" decoding="async">
+    <figure class="region-map-image lima-service-map">
+      <svg viewBox="0 0 410 290" role="img" aria-labelledby="lima-map-title lima-map-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="lima-map-title">Lima and surrounding Northwest Ohio communities</title>
+        <desc id="lima-map-desc">A simplified map showing approximate locations. Lima is the home base, with Toledo to the north, Findlay and Ottawa to the northeast, Van Wert to the west, and Celina and Wapakoneta to the south.</desc>
+        <defs><pattern id="lima-map-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d7c8ab" stroke-opacity=".15" stroke-width="1"/></pattern></defs>
+        <rect width="410" height="290" rx="8" fill="#262c26"/>
+        <rect width="410" height="290" rx="8" fill="url(#lima-map-grid)"/>
+        <path d="M0 39H410M0 140H410M0 240H410" stroke="#d7c8ab" stroke-opacity=".12"/>
+        <path d="M359 25v33m-6-23 6-10 6 10" fill="none" stroke="#edddbd" stroke-width="1.4"/>
+        <text x="359" y="74" text-anchor="middle" fill="#edddbd" font-size="13">N</text>
+        <text x="20" y="33" fill="#edddbd" font-size="13" letter-spacing="2">NORTHWEST OHIO</text>
+        <g fill="#e3c281" stroke="#262c26" stroke-width="2">
+          <circle cx="293" cy="54" r="5"/><circle cx="268" cy="152" r="5"/>
+          <circle cx="191" cy="157" r="5"/><circle cx="75" cy="178" r="5"/>
+          <circle cx="78" cy="230" r="5"/><circle cx="166" cy="226" r="5"/>
+        </g>
+        <g fill="#f5eee1" font-size="17" font-family="Arial,sans-serif" font-weight="600">
+          <text x="284" y="48" text-anchor="end">Toledo</text><text x="280" y="158">Findlay</text>
+          <text x="189" y="144" text-anchor="middle">Ottawa</text><text x="70" y="165" text-anchor="middle">Van Wert</text>
+          <text x="76" y="253" text-anchor="middle">Celina</text><text x="173" y="249">Wapakoneta</text>
+        </g>
+        <circle cx="188" cy="198" r="13" fill="none" stroke="#efd08b" stroke-opacity=".55" stroke-width="2"/>
+        <circle cx="188" cy="198" r="6" fill="#efd08b"/>
+        <text x="207" y="206" fill="#fbe5ad" font-family="Arial,sans-serif" font-weight="700" font-size="23">Lima</text>
+      </svg>
+      <figcaption>Home base: Lima, Ohio. Town locations are approximate.</figcaption>
     </figure>
   </div>
 
