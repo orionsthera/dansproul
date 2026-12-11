@@ -198,6 +198,48 @@
       Artwork and photography © 2026 Dan Sproul · Original photography and artwork · The Loft 419 collection
     </div>
   </footer>
-\n  <script>\n  (function(){\n    function sendEvent(name, params){ if(typeof gtag==='function') gtag('event',name,params||{}); }\n    const q=new URLSearchParams(window.location.search);\n    const campaign={source:q.get('utm_source')||'',medium:q.get('utm_medium')||'',campaign:q.get('utm_campaign')||''};\n    try{\n      if(campaign.source||campaign.medium||campaign.campaign){sessionStorage.setItem('loft419_campaign',JSON.stringify(campaign));}\n      else{const saved=sessionStorage.getItem('loft419_campaign');if(saved)Object.assign(campaign,JSON.parse(saved));}\n    }catch(e){}\n    function common(extra){return Object.assign({venue:'The Loft 419',campaign_source:campaign.source,campaign_medium:campaign.medium,campaign_name:campaign.campaign,page_path:window.location.pathname},extra||{});}\n    sendEvent('loft_page_visit',common());\n    if(campaign.source==='the_loft_419'&&campaign.medium==='qr')sendEvent('loft_qr_visit',common());\n\n    const viewed=new Set();\n    if('IntersectionObserver' in window){\n      const observer=new IntersectionObserver(function(entries){\n        entries.forEach(function(entry){\n          if(!entry.isIntersecting||entry.intersectionRatio<.55)return;\n          const card=entry.target, id=card.dataset.artId||'';\n          if(!id||viewed.has(id))return; viewed.add(id);\n          sendEvent('view_item',common({currency:'USD',value:Number(card.dataset.artPrice||0),items:[{item_id:id,item_name:card.dataset.artName||'',item_category:'Loft 419 Display',price:Number(card.dataset.artPrice||0),quantity:1}]}));\n        });\n      },{threshold:[.55]});\n      document.querySelectorAll('.art-card[data-art-id]').forEach(function(card){observer.observe(card);});\n    }\n\n    document.addEventListener('click',function(event){\n      const link=event.target.closest('a'); if(!link)return;\n      const card=link.closest('.art-card');\n      const id=card?(card.dataset.artId||''):'', name=card?(card.dataset.artName||''):'', price=card?Number(card.dataset.artPrice||0):0;\n      const href=link.href||'', text=(link.textContent||'').trim();\n      if(link.classList.contains('track-purchase')){\n        sendEvent('begin_checkout',common({currency:'USD',value:price,checkout_destination:'PayPal',items:[{item_id:id,item_name:name,item_category:'Loft 419 Display',price:price,quantity:1}]})); return;\n      }\n      if(link.classList.contains('track-other-formats')){\n        sendEvent('select_item',common({link_url:href,destination:'DanSproul Storefront',item_list_name:'Loft 419 Other Sizes and Formats',items:[{item_id:id,item_name:name,item_category:'Loft 419 Display',price:price,quantity:1}]})); return;\n      }\n      if(link.classList.contains('track-footer')){sendEvent('loft_explore_click',common({link_url:href,link_text:text})); return;}\n      if(href.toLowerCase().startsWith('mailto:'))sendEvent('generate_lead',common({lead_type:'email',link_text:text,item_id:id,item_name:name}));\n    });\n  })();\n  </script>\n
+\n  <script>
+  (function(){
+    function sendEvent(name, params){ if(typeof gtag==='function') gtag('event',name,params||{}); }
+    const q=new URLSearchParams(window.location.search);
+    const campaign={source:q.get('utm_source')||'',medium:q.get('utm_medium')||'',campaign:q.get('utm_campaign')||''};
+    try{
+      if(campaign.source||campaign.medium||campaign.campaign){sessionStorage.setItem('loft419_campaign',JSON.stringify(campaign));}
+      else{const saved=sessionStorage.getItem('loft419_campaign');if(saved)Object.assign(campaign,JSON.parse(saved));}
+    }catch(e){}
+    function common(extra){return Object.assign({venue:'The Loft 419',campaign_source:campaign.source,campaign_medium:campaign.medium,campaign_name:campaign.campaign,page_path:window.location.pathname},extra||{});}
+    sendEvent('loft_page_visit',common());
+    if(campaign.source==='the_loft_419'&&campaign.medium==='qr')sendEvent('loft_qr_visit',common());
+
+    const viewed=new Set();
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(!entry.isIntersecting||entry.intersectionRatio<.55)return;
+          const card=entry.target, id=card.dataset.artId||'';
+          if(!id||viewed.has(id))return; viewed.add(id);
+          sendEvent('view_item',common({currency:'USD',value:Number(card.dataset.artPrice||0),items:[{item_id:id,item_name:card.dataset.artName||'',item_category:'Loft 419 Display',price:Number(card.dataset.artPrice||0),quantity:1}]}));
+        });
+      },{threshold:[.55]});
+      document.querySelectorAll('.art-card[data-art-id]').forEach(function(card){observer.observe(card);});
+    }
+
+    document.addEventListener('click',function(event){
+      const link=event.target.closest('a'); if(!link)return;
+      const card=link.closest('.art-card');
+      const id=card?(card.dataset.artId||''):'', name=card?(card.dataset.artName||''):'', price=card?Number(card.dataset.artPrice||0):0;
+      const href=link.href||'', text=(link.textContent||'').trim();
+      if(link.classList.contains('track-purchase')){
+        sendEvent('begin_checkout',common({currency:'USD',value:price,checkout_destination:'PayPal',items:[{item_id:id,item_name:name,item_category:'Loft 419 Display',price:price,quantity:1}]})); return;
+      }
+      if(link.classList.contains('track-other-formats')){
+        sendEvent('select_item',common({link_url:href,destination:'DanSproul Storefront',item_list_name:'Loft 419 Other Sizes and Formats',items:[{item_id:id,item_name:name,item_category:'Loft 419 Display',price:price,quantity:1}]})); return;
+      }
+      if(link.classList.contains('track-footer')){sendEvent('loft_explore_click',common({link_url:href,link_text:text})); return;}
+      if(href.toLowerCase().startsWith('mailto:'))sendEvent('generate_lead',common({lead_type:'email',link_text:text,item_id:id,item_name:name}));
+    });
+  })();
+  </script>
+
 </body>
 </html>
