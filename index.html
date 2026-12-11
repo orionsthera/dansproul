@@ -2428,6 +2428,22 @@
   "description": "Atmospheric nature photography and mixed‑media artwork for interiors, serving designers, healthcare, hospitality, and residential clients."
 }
 </script>
+<style>
+.product-shop{scroll-margin-top:90px}
+.product-shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+.product-group{padding:clamp(12px,1.7vw,22px);border:1px solid rgba(199,164,90,.34);background:#1c1713;color:#f4eee5;min-width:0}
+.product-group h3{margin:0 0 4px;color:#f4eee5;font-size:clamp(22px,2.6vw,33px)}
+.product-group>p{margin:0 0 16px;color:#d6c9b8;font-size:.9rem}
+.product-pick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.product-pick{display:flex;flex-direction:column;border:1px solid rgba(199,164,90,.26);background:#272019;color:#f4eee5;text-decoration:none;min-width:0}
+.product-pick:hover,.product-pick:focus-visible{outline:2px solid #e6bf76;outline-offset:2px}
+.product-pick:hover .product-pick-action{text-decoration:underline}
+.product-pick-preview{display:grid;place-items:center;aspect-ratio:1/1;background:#efebe3;padding:5px}
+.product-pick-preview img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.product-pick-name{padding:9px 9px 4px;font-weight:650;font-size:.9rem;line-height:1.24}
+.product-pick-action{padding:3px 9px 10px;margin-top:auto;color:#e6bf76;font-size:.78rem;line-height:1.25}
+@media(max-width:920px){.product-shop-grid{grid-template-columns:1fr}.product-pick-preview{aspect-ratio:4/3}}
+</style>
 </head>
 
 <body>
@@ -2470,6 +2486,7 @@
       <div class="btns">
         <a class="btn primary" href="best-sellers.html">Shop Best Sellers</a>
         <a class="btn" href="art-collections.html">Explore Collections</a>
+        <a class="btn" href="#shop-by-product">Shop by Product</a>
       </div>
     </div>
   </header>
@@ -2565,6 +2582,33 @@
         <p class="weekly-featured-reassurance">Featured canvas promotion · Prints from $45 · Framed from $100 · Canvas · Metal · Acrylic · Ships worldwide</p>
         <a class="weekly-featured-all" href="best-sellers.html">View All Best Sellers →</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section-pad product-shop" id="shop-by-product" aria-labelledby="product-shop-title">
+    <div class="section-head">
+      <div><p class="eyebrow">Prints &amp; Gifts</p><h2 id="product-shop-title">Shop by product.</h2></div>
+      <p>See the artwork framed, on a puzzle box, or on a mug. Choose a favorite to see size and ordering options in the shop.</p>
+    </div>
+    <div class="product-shop-grid">
+      <section class="product-group" aria-labelledby="shop-framed"><h3 id="shop-framed">Framed Prints</h3><p>Two nature photographs, shown framed.</p>
+        <div class="product-pick-grid">
+        <a class="product-pick" href="https://dansproul.com/featured/dreamy-sunrise-in-cades-cove-smoky-mountains-dan-sproul.html?product=framed-print" aria-label="Shop Cades Cove at Sunrise framed print"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/default/framed-print-leaning/images/artworkimages/medium/3/dreamy-sunrise-in-cades-cove-smoky-mountains-dan-sproul.jpg?style=horizontal" alt="Cades Cove at Sunrise shown as a framed print" loading="lazy" decoding="async"></span><span class="product-pick-name">Cades Cove at Sunrise</span><span class="product-pick-action">View framed print <span aria-hidden="true">→</span></span></a>
+        <a class="product-pick" href="https://dansproul.com/featured/sunlit-forest-trail-in-cuyahoga-valley-national-park-ohio-dan-sproul.html?product=framed-print" aria-label="Shop Sunlit Forest Trail framed print"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/default/framed-print-leaning/images/artworkimages/medium/3/sunlit-forest-trail-in-cuyahoga-valley-national-park-ohio-dan-sproul.jpg?style=vertical" alt="Sunlit Forest Trail shown as a framed print" loading="lazy" decoding="async"></span><span class="product-pick-name">Sunlit Forest Trail</span><span class="product-pick-action">View framed print <span aria-hidden="true">→</span></span></a>
+        </div>
+      </section>
+      <section class="product-group" aria-labelledby="shop-puzzles"><h3 id="shop-puzzles">Jigsaw Puzzles</h3><p>Two Lima designs, shown on the box.</p>
+        <div class="product-pick-grid">
+        <a class="product-pick" href="https://dansproul.com/featured/ottawa-metro-park-lima-ohio-sunrise-kayaker-vintage-travel-poster-dan-sproul.html?product=puzzle" aria-label="Shop Ottawa Metro Park Kayaker jigsaw puzzle"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/medium/box/puzzle/images/artworkimages/medium/3/ottawa-metro-park-lima-ohio-sunrise-kayaker-vintage-travel-poster-dan-sproul.jpg?&amp;targetx=-25&amp;targety=0&amp;imagewidth=1050&amp;imageheight=750&amp;modelwidth=1000&amp;modelheight=750&amp;backgroundcolor=130803&amp;orientation=0&amp;producttype=puzzle-18-24&amp;artworkName=Ottawa+Metro+Park+Lima+Ohio+Sunrise+Kayaker+Vintage+Travel+Poster&amp;artistName=Dan+Sproul" alt="Ottawa Metro Park Kayaker shown as a jigsaw puzzle" loading="lazy" decoding="async"></span><span class="product-pick-name">Ottawa Metro Park Kayaker</span><span class="product-pick-action">View jigsaw puzzle <span aria-hidden="true">→</span></span></a>
+        <a class="product-pick" href="https://dansproul.com/featured/lima-ohio-railroad-heritage-travel-poster-dan-sproul.html?product=puzzle" aria-label="Shop Lima Railroad Heritage jigsaw puzzle"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/medium/box/puzzle/images/artworkimages/medium/3/lima-ohio-railroad-heritage-travel-poster-dan-sproul.jpg?&amp;targetx=-25&amp;targety=0&amp;imagewidth=800&amp;imageheight=1000&amp;modelwidth=750&amp;modelheight=1000&amp;backgroundcolor=A16E53&amp;orientation=1&amp;producttype=puzzle-18-24&amp;artworkName=Lima+Ohio+Railroad+Heritage+Travel+Poster&amp;artistName=Dan+Sproul" alt="Lima Railroad Heritage shown as a jigsaw puzzle" loading="lazy" decoding="async"></span><span class="product-pick-name">Lima Railroad Heritage</span><span class="product-pick-action">View jigsaw puzzle <span aria-hidden="true">→</span></span></a>
+        </div>
+      </section>
+      <section class="product-group" aria-labelledby="shop-mugs"><h3 id="shop-mugs">Coffee Mugs</h3><p>A little Lima for your morning coffee.</p>
+        <div class="product-pick-grid">
+        <a class="product-pick" href="https://dansproul.com/featured/lima-square-downtown-lima-ohio-geometric-pop-art-design-dan-sproul.html?product=coffee-mug" aria-label="Shop Lima Square coffee mug"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/default/main/mug/images/artworkimages/medium/3/lima-square-downtown-lima-ohio-geometric-pop-art-design-dan-sproul.jpg?&amp;targetx=269&amp;targety=0&amp;imagewidth=261&amp;imageheight=333&amp;modelwidth=800&amp;modelheight=333&amp;backgroundcolor=0B0A0B&amp;orientation=0&amp;producttype=coffeemug-11" alt="Lima Square shown as a coffee mug" loading="lazy" decoding="async"></span><span class="product-pick-name">Lima Square</span><span class="product-pick-action">View coffee mug <span aria-hidden="true">→</span></span></a>
+        <a class="product-pick" href="https://dansproul.com/featured/lima-ohio-retro-map-view-dan-sproul.html?product=coffee-mug" aria-label="Shop Lima Retro Map coffee mug"><span class="product-pick-preview"><img src="https://imagerenderer.com/images/rendered/default/main/mug/images/artworkimages/medium/3/lima-ohio-retro-map-view-dan-sproul.jpg?&amp;targetx=164&amp;targety=0&amp;imagewidth=472&amp;imageheight=333&amp;modelwidth=800&amp;modelheight=333&amp;backgroundcolor=0D0E0A&amp;orientation=0&amp;producttype=coffeemug-11" alt="Lima Retro Map shown as a coffee mug" loading="lazy" decoding="async"></span><span class="product-pick-name">Lima Retro Map</span><span class="product-pick-action">View coffee mug <span aria-hidden="true">→</span></span></a>
+        </div>
+      </section>
     </div>
   </section>
 
