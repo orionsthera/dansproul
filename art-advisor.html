@@ -22,6 +22,7 @@
 <meta property="og:description" content="A guided residential artwork consultation with personalized recommendations for feeling, size, frame, orientation, and placement."/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://dsproul.com/art-advisor.html"/>
+<meta property="og:image" content="https://dsproul.com/living%20room%20interior%20mockup%20framed%20mountain%20light.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -399,6 +400,72 @@ body.preview-open{overflow:hidden}
  .site-footer{padding:34px 18px 26px}.footer-grid{grid-template-columns:1fr;gap:0}.footer-section{border-bottom:1px solid rgba(185,138,59,.18)}.footer-section summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;margin:0;padding:13px 0;font-size:18px;cursor:pointer}.footer-section summary::after{content:'+';font-family:Arial;font-size:18px}.footer-section[open] summary::after{content:'–'}.footer-links{padding:0 0 16px}.footer-connect{padding-top:22px}.footer-bottom{text-align:left;margin-top:24px;padding-top:18px;font-size:9px;letter-spacing:.12em}
 }
 @media(max-width:430px){.profile-grid{grid-template-columns:1fr}}
+
+/* Art Advisor refresh: richer photography, comfortable reading and direct next steps. */
+:root{--accent:#d5b36d;--accent-light:#edcd8e;--muted:rgba(242,239,232,.78);--muted-2:rgba(242,239,232,.88);--border:rgba(213,179,109,.24);--border-strong:rgba(213,179,109,.52)}
+body{letter-spacing:.012em;font-weight:400}
+.hero{min-height:0;background:linear-gradient(120deg,#181611,#29231a)}
+.hero::after{display:none}
+.hero-inner{width:100%;max-width:1370px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,5vw,84px);align-items:center;text-align:left;padding:64px clamp(24px,5vw,76px)}
+.hero h1{font-size:clamp(3.3rem,5vw,5.55rem);line-height:1.02;margin-bottom:22px}
+.hero-copy{font-size:1.05rem;line-height:1.72;margin:0 0 24px;max-width:560px}
+.hero-actions,.hero-trust{justify-content:flex-start}
+.hero-trust{gap:12px 18px;margin-top:18px}
+.hero-trust span{font-size:.75rem;letter-spacing:.035em;text-transform:none}
+.hero-visual{min-width:0;margin:0}
+.hero-visual img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--border);box-shadow:var(--shadow)}
+.hero-visual figcaption{font-size:.75rem;margin-top:10px;color:var(--muted)}
+.eyebrow,.question-kicker{font-size:.73rem;letter-spacing:.16em;margin-bottom:16px}
+.btn{min-height:48px;font-size:.82rem;font-weight:500;letter-spacing:.035em;text-transform:none;padding:12px 22px;text-align:center}
+.btn:focus-visible,.option:focus-visible,summary:focus-visible,.art-overlay:focus-visible{outline:3px solid #f1d697;outline-offset:4px}
+.advisor,.results{padding-top:58px;scroll-margin-top:64px}
+.advisor-heading{margin-bottom:26px}
+.advisor-heading p,.results-head p{font-size:1rem;line-height:1.6}
+.progress-top{font-size:.78rem;letter-spacing:.06em}
+.progress-track{height:6px}
+.question h3{font-size:clamp(2rem,4vw,3rem)}
+.question-sub{font-size:.95rem;line-height:1.6}
+.option{min-height:84px;padding:15px;align-items:center}
+.option strong{font-family:Jost,sans-serif;font-size:1.02rem;font-weight:500;line-height:1.3}
+.option small{font-size:.83rem;letter-spacing:0;line-height:1.45}
+.option.selected{border:2px solid var(--accent);padding:14px;background:rgba(213,179,109,.15)}
+.measurement-panel>p,.measurement-help,.measurement-status{font-size:.83rem}
+.measurement-field label,.consultation-field label,.preview-label{font-size:.76rem;letter-spacing:.06em}
+.measurement-input-wrap input,.consultation-field input,.consultation-field textarea,.consultation-field select,.room-preview-controls select{font-size:1rem}
+.measurement-input-wrap span{font-size:.8rem}
+.profile-grid{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:20px}
+.profile-card{min-height:0;padding:15px}
+.profile-card span{font-size:.68rem;letter-spacing:.07em}
+.profile-card strong{font-size:1.25rem}
+.recommendations{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.result-card{display:flex;flex-direction:column}
+.result-card .art-placeholder,.result-card:first-child .art-placeholder{min-height:0;aspect-ratio:4/3}
+.art-placeholder::after{display:none}
+.result-body{padding:18px;display:flex;flex:1;flex-direction:column}
+.match{top:10px;right:10px;font-size:.72rem;letter-spacing:.025em;background:#201b13;color:#f3daaa}
+.result-label{font-size:.72rem;letter-spacing:.08em}
+.result-title{font-size:1.85rem;line-height:1.08}
+.result-reason{font-size:.92rem;line-height:1.55;margin-bottom:16px}
+.result-specs{gap:7px;margin-bottom:16px}
+.result-specs span{font-size:.9rem;line-height:1.45}
+.result-actions{display:grid;gap:9px;margin-top:auto}
+.result-actions .btn{padding:12px 8px;font-size:.83rem;min-height:48px}
+.result-details{margin-top:16px;border-top:1px solid var(--border);padding-top:14px}
+.result-details summary,#profileDesignerTip summary{font-size:.9rem;color:var(--accent);cursor:pointer;line-height:1.4}
+.result-details[open] summary,#profileDesignerTip[open] summary{margin-bottom:12px}
+.match-explanation-title,.designer-tip-kicker,.presentation-kicker{font-size:.7rem;letter-spacing:.06em}
+.match-explanation li,.measurement-summary span,.designer-tip p,.presentation-lines{font-size:.83rem;line-height:1.55}
+#profileDesignerTip{margin:20px 0}
+.report-panel p,.consultation-heading p,.price-guide,.alt-strip p,.consultation-note,.consultation-file-help,.consultation-status,.preview-privacy,.preview-status,.preview-check,.share-panel p,.share-status{font-size:.88rem;line-height:1.55}
+.report-panel-note,.consultation-badge{font-size:.72rem;letter-spacing:.05em}
+.room-stage{background:#d5c8b8 url("art-advisor-demo-room.webp") center/cover no-repeat;touch-action:pan-y}
+.room-preview-head p{font-size:.94rem;line-height:1.6}
+.preview-grid .btn{font-size:.8rem}
+.consultation-confirmation{max-width:900px;padding:20px;margin:24px auto;background:#383a2a;border:1px solid var(--accent);font-size:1rem}
+@media(max-width:1040px){.recommendations{grid-template-columns:repeat(2,minmax(0,1fr))}.recommendations .result-card:first-child{grid-column:auto}.profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr;gap:25px;padding:36px 20px}.hero h1{font-size:clamp(2.9rem,11vw,4.4rem)}.hero-visual img{aspect-ratio:16/10}.hero-actions{flex-direction:row}.hero-trust span{font-size:.74rem}.hero-copy{font-size:.98rem}.advisor,.results{padding:40px 18px}.recommendations{grid-template-columns:1fr}.result-card .art-placeholder,.result-card:first-child .art-placeholder{aspect-ratio:4/3}.profile-card strong{font-size:1.2rem}.quiz-actions{flex-direction:row}.quiz-actions .btn{width:auto;flex:1}.report-panel .btn{white-space:normal}}
+@media(max-width:400px){.hero-trust{gap:8px 10px}.hero-trust span{font-size:.69rem}.profile-grid{grid-template-columns:1fr 1fr}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -426,43 +493,23 @@ body.preview-open{overflow:hidden}
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="eyebrow">A Guided Residential Art Consultation</p>
-    <h1>Find artwork that<br><em>belongs in your home.</em></h1>
-    <p class="hero-copy">The right artwork can transform the way a room feels—from a <strong>calming retreat</strong> to a warm gathering place or a <strong>bold statement</strong> that defines the entire space. Answer a few thoughtful questions and receive recommendations shaped around your room, style, wall, and desired atmosphere.</p>
-    <div class="hero-actions">
-      <button class="btn btn-solid" type="button" onclick="document.getElementById('advisor').scrollIntoView({behavior:'smooth'})">Start Your Art Consultation</button>
-      <a class="btn btn-out" href="in-your-space.html">Already Have a Print in Mind?</a>
+    <div class="hero-text">
+      <p class="eyebrow">Free Personal Art Advisor</p>
+      <h1>Find artwork that <em>belongs in your home.</em></h1>
+      <p class="hero-copy">Answer seven quick questions to discover three artworks suited to your room, with personalized size and framing guidance. Then preview your favorite in your own space.</p>
+      <div class="hero-actions"><button class="btn btn-solid" type="button" data-advisor-start onclick="document.getElementById('advisor').scrollIntoView({behavior:'smooth'})">Find Art for My Room</button></div>
+      <div class="hero-trust"><span>Free</span><span>No email required</span><span>Private room preview</span></div>
     </div>
-    <div class="hero-trust"><span>About 60 seconds</span><span>No email required</span><span>Personalized guidance</span><span>Designed for real homes</span></div>
+    <figure class="hero-visual"><img src="living%20room%20interior%20mockup%20framed%20mountain%20light.jpg" alt="Framed mountain artwork by Dan Sproul displayed in a warmly lit living room" width="1672" height="941" fetchpriority="high" decoding="async"><figcaption>Artwork by Dan Sproul, shown in a room setting.</figcaption></figure>
   </div>
 </header>
-
-<section class="influence">
-  <div class="influence-grid">
-    <div>
-      <p class="eyebrow">How a Room Should Feel</p>
-      <h2>Artwork does more than <em>fill a wall.</em></h2>
-    </div>
-    <div>
-      <div class="influence-copy">
-        <p>Artwork changes the emotional center of a room. A soft water scene can slow the space down. An open horizon can make it feel brighter and more expansive. A dramatic monochrome landscape or layered heritage piece can introduce strength, character, and conversation.</p>
-        <p>This advisor begins with you—not an artist, collection, or product category. It considers the atmosphere you want to create, the room you live in, the scale of your wall, and the visual personality that feels most natural to you.</p>
-      </div>
-      <div class="mood-scale">
-        <div class="mood-card"><span>Quiet</span><strong>A calming retreat</strong></div>
-        <div class="mood-card"><span>Welcoming</span><strong>A warm focal point</strong></div>
-        <div class="mood-card"><span>Expressive</span><strong>A bold statement</strong></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="advisor" id="advisor">
   <div class="advisor-shell">
     <div class="advisor-heading">
       <p class="eyebrow">Your Artwork Profile</p>
-      <h2>Let’s discover what feels <em>right for your space.</em></h2>
-      <p>Choose the answers that feel closest. Your selections are scored against a curated library of photography, mixed media, monochrome, and statement pieces rather than being limited by rigid filters.</p>
+      <h2>Tell us about <em>your room.</em></h2>
+      <p>Choose the answers that feel right to you. You can go back and change them at any time.</p>
     </div>
     <div class="progress-wrap">
       <div class="progress-top"><span id="progressLabel">Question 1 of 7</span><span id="progressPercent">14%</span></div>
@@ -472,65 +519,65 @@ body.preview-open{overflow:hidden}
       <div class="question active" data-question="room">
         <p class="question-kicker">The Space</p><h3>Which room are you decorating?</h3><p class="question-sub">Choose the room where the artwork will have the greatest visual impact.</p>
         <div class="option-grid">
-          <button class="option" data-value="living"><span class="option-icon">L</span><span><strong>Living Room</strong><small>A focal point above a sofa, mantel, or feature wall.</small></span></button>
-          <button class="option" data-value="bedroom"><span class="option-icon">B</span><span><strong>Bedroom</strong><small>A quieter piece that helps the room feel restful and complete.</small></span></button>
-          <button class="option" data-value="dining"><span class="option-icon">D</span><span><strong>Dining Room</strong><small>Artwork that adds warmth, atmosphere, and conversation.</small></span></button>
-          <button class="option" data-value="entry"><span class="option-icon">E</span><span><strong>Entryway</strong><small>A strong first impression for a foyer or narrow wall.</small></span></button>
-          <button class="option" data-value="office"><span class="option-icon">O</span><span><strong>Home Office</strong><small>A composed, inspiring view that supports focus.</small></span></button>
-          <button class="option" data-value="whole"><span class="option-icon">H</span><span><strong>Whole Home</strong><small>A flexible visual direction that can connect multiple rooms.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="living"><span class="option-icon">L</span><span><strong>Living Room</strong><small>A focal point above a sofa, mantel, or feature wall.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="bedroom"><span class="option-icon">B</span><span><strong>Bedroom</strong><small>A quieter piece that helps the room feel restful and complete.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="dining"><span class="option-icon">D</span><span><strong>Dining Room</strong><small>Artwork that adds warmth, atmosphere, and conversation.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="entry"><span class="option-icon">E</span><span><strong>Entryway</strong><small>A strong first impression for a foyer or narrow wall.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="office"><span class="option-icon">O</span><span><strong>Home Office</strong><small>A composed, inspiring view that supports focus.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="whole"><span class="option-icon">H</span><span><strong>Whole Home</strong><small>A flexible visual direction that can connect multiple rooms.</small></span></button>
         </div>
       </div>
       <div class="question" data-question="mood">
         <p class="question-kicker">The Feeling &amp; Presence</p><h3>How should the artwork change the feeling of your room?</h3><p class="question-sub">Choose the emotional effect and level of character you want. This combines mood and design direction into one decision.</p>
         <div class="option-grid">
-          <button class="option" data-value="calm" data-direction="retreat"><span class="option-icon">01</span><span><strong>A Quiet Retreat</strong><small>Soft, open, restorative artwork that helps the room exhale.</small></span></button>
-          <button class="option" data-value="warm" data-direction="warmth"><span class="option-icon">02</span><span><strong>Warm &amp; Welcoming</strong><small>Inviting natural color, texture, and a comfortable focal point.</small></span></button>
-          <button class="option" data-value="bright" data-direction="escape"><span class="option-icon">03</span><span><strong>Bright &amp; Expansive</strong><small>Airy scenery, distance, and light that visually open the room.</small></span></button>
-          <button class="option" data-value="refined" data-direction="refined"><span class="option-icon">04</span><span><strong>Refined &amp; Sophisticated</strong><small>Controlled color, elegant composition, and quiet confidence.</small></span></button>
-          <button class="option" data-value="dramatic" data-direction="statement"><span class="option-icon">05</span><span><strong>Bold &amp; Memorable</strong><small>Stronger contrast, scale, or color that immediately draws attention.</small></span></button>
-          <button class="option" data-value="personal" data-direction="wildlife"><span class="option-icon">06</span><span><strong>Expressive &amp; Character-Rich</strong><small>Wildlife, heritage, or distinctive imagery with a personal point of view.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="calm" data-direction="retreat"><span class="option-icon">01</span><span><strong>A Quiet Retreat</strong><small>Soft, open, restorative artwork that helps the room exhale.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="warm" data-direction="warmth"><span class="option-icon">02</span><span><strong>Warm &amp; Welcoming</strong><small>Inviting natural color, texture, and a comfortable focal point.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="bright" data-direction="escape"><span class="option-icon">03</span><span><strong>Bright &amp; Expansive</strong><small>Airy scenery, distance, and light that visually open the room.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="refined" data-direction="refined"><span class="option-icon">04</span><span><strong>Refined &amp; Sophisticated</strong><small>Controlled color, elegant composition, and quiet confidence.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="dramatic" data-direction="statement"><span class="option-icon">05</span><span><strong>Bold &amp; Memorable</strong><small>Stronger contrast, scale, or color that immediately draws attention.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="personal" data-direction="wildlife"><span class="option-icon">06</span><span><strong>Expressive &amp; Character-Rich</strong><small>Wildlife, heritage, or distinctive imagery with a personal point of view.</small></span></button>
         </div>
       </div>
       <div class="question" data-question="style">
         <p class="question-kicker">The Interior</p><h3>Which style feels closest to your home?</h3><p class="question-sub">It does not need to be exact—choose the closest overall direction.</p>
         <div class="option-grid">
-          <button class="option" data-value="modern"><span class="option-icon">M</span><span><strong>Modern</strong><small>Clean lines, simple forms, and intentional contrast.</small></span></button>
-          <button class="option" data-value="transitional"><span class="option-icon">T</span><span><strong>Transitional</strong><small>A balanced mix of traditional warmth and modern restraint.</small></span></button>
-          <button class="option" data-value="rustic"><span class="option-icon">R</span><span><strong>Rustic or Lodge</strong><small>Natural materials, warmth, texture, and regional character.</small></span></button>
-          <button class="option" data-value="coastal"><span class="option-icon">C</span><span><strong>Coastal</strong><small>Light palettes, relaxed comfort, and open atmosphere.</small></span></button>
-          <button class="option" data-value="traditional"><span class="option-icon">TR</span><span><strong>Traditional</strong><small>Classic forms, layered detail, and enduring character.</small></span></button>
-          <button class="option" data-value="eclectic"><span class="option-icon">E</span><span><strong>Collected & Eclectic</strong><small>A more personal room with expressive objects and contrast.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="modern"><span class="option-icon">M</span><span><strong>Modern</strong><small>Clean lines, simple forms, and intentional contrast.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="transitional"><span class="option-icon">T</span><span><strong>Transitional</strong><small>A balanced mix of traditional warmth and modern restraint.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="rustic"><span class="option-icon">R</span><span><strong>Rustic or Lodge</strong><small>Natural materials, warmth, texture, and regional character.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="coastal"><span class="option-icon">C</span><span><strong>Coastal</strong><small>Light palettes, relaxed comfort, and open atmosphere.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="traditional"><span class="option-icon">TR</span><span><strong>Traditional</strong><small>Classic forms, layered detail, and enduring character.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="eclectic"><span class="option-icon">E</span><span><strong>Collected & Eclectic</strong><small>A more personal room with expressive objects and contrast.</small></span></button>
         </div>
       </div>
       <div class="question" data-question="wall">
         <p class="question-kicker">The Placement</p><h3>Where will the artwork live?</h3><p class="question-sub">Placement helps determine orientation, scale, and visual weight.</p>
         <div class="option-grid">
-          <button class="option" data-value="sofa"><span class="option-icon">—</span><span><strong>Above a Sofa</strong><small>Usually a wide horizontal piece around two-thirds the sofa width.</small></span></button>
-          <button class="option" data-value="bed"><span class="option-icon">—</span><span><strong>Above a Bed</strong><small>A calm horizontal anchor centered over the headboard.</small></span></button>
-          <button class="option" data-value="console"><span class="option-icon">▭</span><span><strong>Above a Console or Mantel</strong><small>A medium-to-large focal piece with balanced proportions.</small></span></button>
-          <button class="option" data-value="vertical"><span class="option-icon">▯</span><span><strong>Narrow or Vertical Wall</strong><small>A portrait orientation or strong square composition.</small></span></button>
-          <button class="option" data-value="feature"><span class="option-icon">□</span><span><strong>Large Feature Wall</strong><small>A statement-scale piece with room to breathe.</small></span></button>
-          <button class="option" data-value="unsure"><span class="option-icon">?</span><span><strong>I’m Not Sure</strong><small>Receive a flexible recommendation with a sizing rule.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="sofa"><span class="option-icon">—</span><span><strong>Above a Sofa</strong><small>Usually a wide horizontal piece around two-thirds the sofa width.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="bed"><span class="option-icon">—</span><span><strong>Above a Bed</strong><small>A calm horizontal anchor centered over the headboard.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="console"><span class="option-icon">▭</span><span><strong>Above a Console or Mantel</strong><small>A medium-to-large focal piece with balanced proportions.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="vertical"><span class="option-icon">▯</span><span><strong>Narrow or Vertical Wall</strong><small>A portrait orientation or strong square composition.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="feature"><span class="option-icon">□</span><span><strong>Large Feature Wall</strong><small>A statement-scale piece with room to breathe.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="unsure"><span class="option-icon">?</span><span><strong>I’m Not Sure</strong><small>Receive a flexible recommendation with a sizing rule.</small></span></button>
         </div>
       </div>
       <div class="question" data-question="palette">
         <p class="question-kicker">The Palette</p><h3>Which color direction fits your room?</h3><p class="question-sub">The advisor will use this as guidance, not a strict matching rule.</p>
         <div class="option-grid">
-          <button class="option" data-value="neutral"><span class="option-icon">N</span><span><strong>Neutral & Natural</strong><small>Cream, beige, wood, stone, taupe, and soft gray.</small></span></button>
-          <button class="option" data-value="cool"><span class="option-icon">C</span><span><strong>Cool & Airy</strong><small>Blue, gray, white, mist, water, and open sky.</small></span></button>
-          <button class="option" data-value="warm"><span class="option-icon">W</span><span><strong>Warm & Earthy</strong><small>Rust, amber, brown, gold, olive, and autumn color.</small></span></button>
-          <button class="option" data-value="dark"><span class="option-icon">D</span><span><strong>Dark & Moody</strong><small>Charcoal, deep blue, black, shadow, and strong contrast.</small></span></button>
-          <button class="option" data-value="color"><span class="option-icon">V</span><span><strong>Colorful & Expressive</strong><small>A stronger visual accent or conversation piece.</small></span></button>
-          <button class="option" data-value="flexible"><span class="option-icon">A</span><span><strong>Open to Anything</strong><small>Prioritize mood and composition over exact color.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="neutral"><span class="option-icon">N</span><span><strong>Neutral & Natural</strong><small>Cream, beige, wood, stone, taupe, and soft gray.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="cool"><span class="option-icon">C</span><span><strong>Cool & Airy</strong><small>Blue, gray, white, mist, water, and open sky.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="warm"><span class="option-icon">W</span><span><strong>Warm & Earthy</strong><small>Rust, amber, brown, gold, olive, and autumn color.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="dark"><span class="option-icon">D</span><span><strong>Dark & Moody</strong><small>Charcoal, deep blue, black, shadow, and strong contrast.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="color"><span class="option-icon">V</span><span><strong>Colorful & Expressive</strong><small>A stronger visual accent or conversation piece.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="flexible"><span class="option-icon">A</span><span><strong>Open to Anything</strong><small>Prioritize mood and composition over exact color.</small></span></button>
         </div>
       </div>
       <div class="question" data-question="scale">
         <p class="question-kicker">The Scale</p><h3>How much presence should the artwork have?</h3><p class="question-sub">This determines whether the result should blend gently or command attention.</p>
         <div class="option-grid">
-          <button class="option" data-value="quiet"><span class="option-icon">S</span><span><strong>Subtle Support</strong><small>Complements the room without becoming the dominant element.</small></span></button>
-          <button class="option" data-value="balanced"><span class="option-icon">M</span><span><strong>Balanced Focal Point</strong><small>Clearly important, but still integrated with the furnishings.</small></span></button>
-          <button class="option" data-value="statement"><span class="option-icon">L</span><span><strong>Statement Piece</strong><small>The artwork should define the room and be noticed immediately.</small></span></button>
-          <button class="option" data-value="unknown"><span class="option-icon">?</span><span><strong>Help Me Decide</strong><small>Use the room and placement answers to recommend scale.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="quiet"><span class="option-icon">S</span><span><strong>Subtle Support</strong><small>Complements the room without becoming the dominant element.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="balanced"><span class="option-icon">M</span><span><strong>Balanced Focal Point</strong><small>Clearly important, but still integrated with the furnishings.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="statement"><span class="option-icon">L</span><span><strong>Statement Piece</strong><small>The artwork should define the room and be noticed immediately.</small></span></button>
+          <button class="option" aria-pressed="false" data-value="unknown"><span class="option-icon">?</span><span><strong>Help Me Decide</strong><small>Use the room and placement answers to recommend scale.</small></span></button>
         </div>
       </div>
       
@@ -539,12 +586,12 @@ body.preview-open{overflow:hidden}
         <h3>How wide is the wall?</h3>
         <p class="question-sub">An estimate is enough. The advisor will recommend a realistic artwork width and show how much of the wall or furniture it will fill.</p>
         <div class="option-grid measurement-presets">
-          <button class="option dimension-option" data-value="48" type="button"><span class="option-icon">48</span><span><strong>48-inch Wall</strong><small>Small wall, nook, entry, or compact furniture arrangement.</small></span></button>
-          <button class="option dimension-option" data-value="60" type="button"><span class="option-icon">60</span><span><strong>60-inch Wall</strong><small>Common above a console, twin bed, or compact sofa.</small></span></button>
-          <button class="option dimension-option" data-value="72" type="button"><span class="option-icon">72</span><span><strong>72-inch Wall</strong><small>A versatile residential wall with room for medium-to-large art.</small></span></button>
-          <button class="option dimension-option" data-value="96" type="button"><span class="option-icon">96</span><span><strong>96-inch Wall</strong><small>Works well for larger sofas, beds, dining rooms, and focal walls.</small></span></button>
-          <button class="option dimension-option" data-value="120" type="button"><span class="option-icon">120</span><span><strong>120-inch Wall</strong><small>A broad feature wall suited to statement-scale artwork.</small></span></button>
-          <button class="option dimension-option" data-value="unknown" type="button"><span class="option-icon">?</span><span><strong>I Don’t Know</strong><small>Use professional sizing rules based on the room and placement.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="48" type="button"><span class="option-icon">48</span><span><strong>48-inch Wall</strong><small>Small wall, nook, entry, or compact furniture arrangement.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="60" type="button"><span class="option-icon">60</span><span><strong>60-inch Wall</strong><small>Common above a console, twin bed, or compact sofa.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="72" type="button"><span class="option-icon">72</span><span><strong>72-inch Wall</strong><small>A versatile residential wall with room for medium-to-large art.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="96" type="button"><span class="option-icon">96</span><span><strong>96-inch Wall</strong><small>Works well for larger sofas, beds, dining rooms, and focal walls.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="120" type="button"><span class="option-icon">120</span><span><strong>120-inch Wall</strong><small>A broad feature wall suited to statement-scale artwork.</small></span></button>
+          <button class="option dimension-option" aria-pressed="false" data-value="unknown" type="button"><span class="option-icon">?</span><span><strong>I Don’t Know</strong><small>Use professional sizing rules based on the room and placement.</small></span></button>
         </div>
         <div class="measurement-panel">
           <h4>Or enter your own measurements.</h4>
@@ -565,6 +612,7 @@ body.preview-open{overflow:hidden}
   </div>
 </section>
 
+<div id="consultationConfirmation" class="consultation-confirmation" hidden role="status">Thank you. Your consultation was sent to Dan for personal review.</div>
 <section class="results" id="results">
   <div class="results-inner">
     <div class="results-head"><p class="eyebrow">Your Personalized Direction</p><h2>Your home’s art personality is <em id="profileName">Quietly Refined.</em></h2><p id="profileIntro">Your strongest direction combines a composed focal point with natural atmosphere, restrained color, and enough visual presence to make the room feel complete.</p></div>
@@ -575,8 +623,8 @@ body.preview-open{overflow:hidden}
       <div class="profile-card"><span>Placement</span><strong id="profilePlacement">Centered Focal Point</strong></div>
       <div class="profile-card"><span>Measured Fit</span><strong id="profileMeasurement">Professional sizing rule</strong></div>
     </div>
-    <div class="designer-tip" id="profileDesignerTip"><span class="designer-tip-kicker">Primary Designer Guidance</span><strong id="profileDesignerTipTitle"></strong><p id="profileDesignerTipText"></p></div>
     <div class="recommendations" id="recommendations"></div>
+    <details class="designer-tip" id="profileDesignerTip"><summary>Placement advice for your room</summary><strong id="profileDesignerTipTitle"></strong><p id="profileDesignerTipText"></p></details>
     <div class="report-panel">
       <div>
         <p class="eyebrow" style="margin-bottom:8px">Keep Your Recommendations</p>
@@ -620,14 +668,12 @@ body.preview-open{overflow:hidden}
         <div class="consultation-actions"><button class="btn btn-solid" id="askDanBtn" type="submit">Send Consultation to Dan</button><button class="btn btn-out" id="saveBeforeEmailBtn" type="button">Open Room Visualizer</button><span class="consultation-status" id="consultationStatus" aria-live="polite"></span></div>
       </form>
     </section>
-    <div class="price-guide"><strong>FAA price guide:</strong> Final pricing changes with artwork size, product type, frame, mat, paper, and current Fine Art America pricing. Based on the configurations reviewed, smaller framed pieces may begin around $110, medium canvas or acrylic presentations may fall around $170–$215, and larger canvas presentations can reach roughly $360 or more. Use these figures only as planning guidance; the linked product page shows the current exact total.</div>
-    <div class="alt-strip"><p><strong style="color:var(--off-white);font-weight:400">Your results are scored, not filtered.</strong> Each recommendation is compared across the combined feeling you selected, palette, room, interior style, placement, orientation, and desired visual presence. This working edition uses 83 curated artworks across quiet, warm, refined, statement, escape, wildlife, coastal, monochrome, and heritage-led directions.</p><button class="btn btn-out" id="restartBtn" type="button">Retake Consultation</button></div>
+    <div class="price-guide">Select “View Sizes &amp; Prices” to see current print options, available sizes, framing and pricing on the artwork page.</div>
+    <div class="alt-strip"><p>Want to explore a different room or style? Take the advisor again.</p><button class="btn btn-out" id="restartBtn" type="button">Retake Consultation</button></div>
   </div>
 </section>
 
-<section class="closing">
-  <p class="eyebrow">One Guided Experience</p><h2>Choose it, then see it in <em>your own room.</em></h2><p>Complete the consultation, then select “See This in My Room” beneath any recommendation. That exact artwork opens automatically in the private preview tool on this page.</p><a class="btn btn-solid" href="#advisor">Start or Retake the Art Advisor</a>
-</section>
+
 
 
 <section class="recommendation-report" id="recommendationReport" aria-label="Printable Art Advisor recommendation report">
@@ -665,9 +711,8 @@ body.preview-open{overflow:hidden}
     <div class="room-preview-layout">
       <div class="room-stage-panel">
         <div class="room-stage" id="roomStage">
-          <div class="demo-window"></div>
-          <div class="demo-sofa"></div>
-          <div class="art-overlay" id="artOverlay">
+          
+          <div class="art-overlay" id="artOverlay" tabindex="0" aria-label="Move artwork with arrow keys">
             <div class="art-frame black" id="artFrame">
               <div class="art-mat has-mat" id="artMat">
                 <img id="previewArtwork" alt="Selected artwork room preview"/>
@@ -688,7 +733,7 @@ body.preview-open{overflow:hidden}
             <input id="previewRoomInput" type="file" accept="image/jpeg,image/png,image/webp"/>
           </label>
           <div class="preview-grid" style="margin-top:8px">
-            <button class="btn btn-out" id="previewDemoBtn" type="button">Demo Room</button>
+            <button class="btn btn-out" id="previewDemoBtn" type="button">Use Demo Room</button>
             <button class="btn btn-out" id="previewClearBtn" type="button">Clear Photo</button>
           </div>
         </div>
@@ -712,7 +757,7 @@ body.preview-open{overflow:hidden}
         </div>
         <div class="preview-final-actions">
           <button class="btn btn-solid" id="previewSave" type="button">Save My Room Preview</button>
-          <a class="btn btn-out preview-purchase" id="previewPurchase" href="https://dansproul.com" target="_blank" rel="noopener">View Current Options & Price</a>
+          <a class="btn btn-out preview-purchase" id="previewPurchase" href="https://dansproul.com" target="_blank" rel="noopener">View Sizes &amp; Prices</a>
         </div>
         <div class="share-panel">
           <h4>Share this room preview</h4><p>Save the preview JPG first. On supported phones and tablets, Share Preview opens the device’s native sharing menu.</p>
@@ -828,9 +873,14 @@ body.preview-open{overflow:hidden}
     });
   }
 
-  let index=0;
+  let index=0, started=false, completed=false;
+  const trackedSteps=new Set();
+  function track(name,params={}){if(typeof gtag==='function')gtag('event',name,{source_page:location.pathname,...params});}
+  function startAttempt(){if(!started){started=true;track('art_advisor_start',{total_questions:questions.length});}}
+  function trackStep(){startAttempt();if(!trackedSteps.has(index)){trackedSteps.add(index);track('art_advisor_step',{question_number:index+1,question_name:questions[index].dataset.question,total_questions:questions.length});}}
+  document.querySelectorAll('[data-advisor-start]').forEach(b=>b.addEventListener('click',startAttempt));
   questions.forEach(q=>q.querySelectorAll('.option').forEach(btn=>btn.addEventListener('click',()=>{
-    q.querySelectorAll('.option').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');
+    startAttempt();q.querySelectorAll('.option').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});btn.classList.add('selected');btn.setAttribute('aria-pressed','true');
     if(q.dataset.question==='dimensions'){
       const value=btn.dataset.value;setMeasurementAnswer(value,'preset');wallWidthInput.value=value==='unknown'?'':value;
       if(value==='unknown'){answers.furnitureWidth=null;answers.ceilingHeight=null;furnitureWidthInput.value='';ceilingHeightInput.value='';measurementStatus.textContent='No problem. Professional sizing rules will be used instead.'}
@@ -845,13 +895,13 @@ body.preview-open{overflow:hidden}
   applyMeasurements.addEventListener('click',()=>{
     const wall=validMeasurement(wallWidthInput.value,24,300),furniture=validMeasurement(furnitureWidthInput.value,24,240),ceiling=validMeasurement(ceilingHeightInput.value,72,240);
     if(!wall){measurementStatus.textContent='Please enter a wall width between 24 and 300 inches.';wallWidthInput.focus();return}
-    document.querySelectorAll('.dimension-option').forEach(o=>o.classList.remove('selected'));
-    setMeasurementAnswer(wall,'custom');answers.furnitureWidth=furniture;answers.ceilingHeight=ceiling;
+    document.querySelectorAll('.dimension-option').forEach(o=>{o.classList.remove('selected');o.setAttribute('aria-pressed','false')});
+    startAttempt();setMeasurementAnswer(wall,'custom');answers.furnitureWidth=furniture;answers.ceilingHeight=ceiling;
     const parts=[`${wall}-inch wall`];if(furniture)parts.push(`${furniture}-inch furniture`);if(ceiling)parts.push(`${ceiling}-inch ceiling`);
     measurementStatus.textContent=`Measurements saved: ${parts.join(', ')}.`;applyMeasurements.textContent='Measurements Saved';setTimeout(()=>applyMeasurements.textContent='Use These Measurements',1400);
   });
   function render(){questions.forEach((q,i)=>q.classList.toggle('active',i===index));const p=Math.round(((index+1)/questions.length)*100);bar.style.width=p+'%';label.textContent=`Question ${index+1} of ${questions.length}`;pct.textContent=p+'%';back.disabled=index===0;next.textContent=index===questions.length-1?'See My Recommendations':'Continue';next.disabled=!answers[questions[index].dataset.question];}
-  next.addEventListener('click',()=>{if(index<questions.length-1){index++;render();}else{try{buildResults();document.getElementById('results').classList.add('visible');document.getElementById('results').scrollIntoView({behavior:'smooth'});}catch(error){console.error('Art Advisor recommendation error:',error);next.disabled=false;next.textContent='Try Recommendations Again';const status=document.getElementById('measurementStatus');if(status)status.textContent='The recommendations encountered a temporary display error. Please refresh and try again.';}}});
+  next.addEventListener('click',()=>{if(next.disabled)return;trackStep();if(index<questions.length-1){index++;render();}else{try{buildResults();if(!completed){completed=true;track('art_advisor_complete',{total_questions:questions.length});}document.getElementById('results').classList.add('visible');document.getElementById('results').scrollIntoView({behavior:'smooth'});}catch(error){console.error('Art Advisor recommendation error:',error);next.disabled=false;next.textContent='Try Recommendations Again';const status=document.getElementById('measurementStatus');if(status)status.textContent='The recommendations encountered a temporary display error. Please refresh and try again.';}}});
   back.addEventListener('click',()=>{if(index>0){index--;render();}});
 
   function selectedArtworkForContact(){return latestRecommendations.find(a=>a.title===consultArtwork.value)||latestRecommendations[0]||{}}
@@ -915,6 +965,7 @@ body.preview-open{overflow:hidden}
       return;
     }
     syncConsultationFields();
+    track('project_inquiry',{method:'art_advisor_form',artwork_title:consultArtwork.value});
     askDanBtn.disabled=true;
     askDanBtn.textContent='Sending…';
     consultationStatus.textContent='Submitting your consultation securely…';
@@ -927,20 +978,21 @@ body.preview-open{overflow:hidden}
   if(consultationQuery.get('consultation')==='sent'){
     consultationStatus.textContent='Thank you. Your consultation was sent to Dan for personal review.';
     consultationStatus.classList.add('success');
-    document.getElementById('askDan')?.scrollIntoView({block:'center'});
+    const confirmation=document.getElementById('consultationConfirmation');confirmation.hidden=false;confirmation.scrollIntoView({block:'center'});track('art_advisor_inquiry_sent');
     if(window.history&&window.history.replaceState)window.history.replaceState({},document.title,window.location.pathname+'#askDan');
   }
 
-  document.getElementById('restartBtn').addEventListener('click',()=>{index=0;Object.keys(answers).forEach(k=>delete answers[k]);document.querySelectorAll('.option').forEach(x=>x.classList.remove('selected'));wallWidthInput.value='';furnitureWidthInput.value='';ceilingHeightInput.value='';measurementStatus.textContent='Choose a common wall width above or enter a custom measurement.';document.getElementById('results').classList.remove('visible');render();document.getElementById('advisor').scrollIntoView({behavior:'smooth'});});
+  document.getElementById('restartBtn').addEventListener('click',()=>{index=0;started=false;completed=false;trackedSteps.clear();Object.keys(answers).forEach(k=>delete answers[k]);document.querySelectorAll('.option').forEach(x=>{x.classList.remove('selected');x.setAttribute('aria-pressed','false')});wallWidthInput.value='';furnitureWidthInput.value='';ceilingHeightInput.value='';measurementStatus.textContent='Choose a common wall width above or enter a custom measurement.';document.getElementById('results').classList.remove('visible');render();document.getElementById('advisor').scrollIntoView({behavior:'smooth'});});
 
   document.getElementById('saveReportBtn').addEventListener('click',()=>{
+    track('recommendation_report_save',{action:'print_dialog_open'});let printed=false;const printOnce=()=>{if(!printed){printed=true;window.print();}};
     const reportImages=[...document.querySelectorAll('#recommendationReport img')];
     const pending=reportImages.filter(img=>!img.complete);
-    if(!pending.length){window.print();return;}
+    if(!pending.length){printOnce();return;}
     let resolved=0;
-    const finish=()=>{resolved++;if(resolved>=pending.length)window.print()};
+    const finish=()=>{resolved++;if(resolved>=pending.length)printOnce()};
     pending.forEach(img=>{img.addEventListener('load',finish,{once:true});img.addEventListener('error',finish,{once:true})});
-    setTimeout(()=>window.print(),1800);
+    setTimeout(printOnce,1800);
   });
   const includes=(arr,val)=>arr&&arr.includes(val);
   function desiredEnergy(){return answers.scale==='quiet'?1:answers.scale==='statement'?5:answers.scale==='balanced'?3:(answers.wall==='feature'?5:3)}
@@ -957,7 +1009,6 @@ body.preview-open{overflow:hidden}
     if(answers.wall==='feature')s+=a.energy>=3?5:1;
     return s;
   }
-  function resultPercent(score,max,min){return Math.max(min,Math.min(max,Math.round(78+(score-55)*.31)))}
   function scalePreference(){return answers.scale==='unknown'?(answers.wall==='feature'?'statement':'balanced'):answers.scale}
   function sizeCandidates(a){
     if(a.orientation==='vertical')return [{w:16,h:24},{w:20,h:30},{w:24,h:36},{w:30,h:45},{w:40,h:60}];
@@ -1141,7 +1192,7 @@ body.preview-open{overflow:hidden}
     return `Prepared for a ${room.toLowerCase()} with a ${style.toLowerCase()} direction and ${palette.toLowerCase()} palette. These recommendations were selected by comparing room, the combined feeling and presence selected, style, palette, wall placement, orientation, and desired visual presence.`;
   }
 
-  function buildPrintableReport(top3,labels,percentages){
+  function buildPrintableReport(top3,labels){
     document.getElementById('reportDate').textContent=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric'}).format(new Date());
     document.getElementById('reportTitle').textContent=document.getElementById('profileName').textContent.replace(/\.$/,'')+' Art Recommendation';
     document.getElementById('reportIntro').textContent=reportProfileSummary();
@@ -1156,7 +1207,7 @@ body.preview-open{overflow:hidden}
     container.innerHTML=top3.map((a,i)=>{
       const presentation=presentationFor(a);
       const reasons=matchReasons(a);
-      return `<article class="report-art"><div class="report-art-image"><img data-art-image="${a.image}" alt="${a.title}"></div><div><div class="report-art-label">${labels[i]} · ${percentages[i]}% Match</div><h3>${a.title}</h3><p>${a.reason}</p><ul>${reasons.map(reason=>`<li>${reason}</li>`).join('')}</ul><div class="report-spec"><span><strong>Size:</strong> ${sizeGuidance(a)}</span><span><strong>Placement:</strong> ${placementText(a)}</span><span><strong>Measured fit:</strong> ${measurementSummary(a).title}</span><span><strong>Presentation:</strong> ${presentation.best}</span><span><strong>Configuration:</strong> ${presentation.details}</span></div><div class="report-tip"><strong>Designer tip:</strong> ${designerTip(a).title} ${designerTip(a).text}</div><div class="report-link">${a.url}</div></div></article>`;
+      return `<article class="report-art"><div class="report-art-image"><img data-art-image="${a.image}" alt="${a.title}"></div><div><div class="report-art-label">${labels[i]}</div><h3>${a.title}</h3><p>${a.reason}</p><ul>${reasons.map(reason=>`<li>${reason}</li>`).join('')}</ul><div class="report-spec"><span><strong>Size:</strong> ${sizeGuidance(a)}</span><span><strong>Placement:</strong> ${placementText(a)}</span><span><strong>Measured fit:</strong> ${measurementSummary(a).title}</span><span><strong>Presentation:</strong> ${presentation.best}</span><span><strong>Configuration:</strong> ${presentation.details}</span></div><div class="report-tip"><strong>Designer tip:</strong> ${designerTip(a).title} ${designerTip(a).text}</div><div class="report-link">${a.url}</div></div></article>`;
     }).join('');
     wireArtworkImages(container);
   }
@@ -1167,16 +1218,15 @@ body.preview-open{overflow:hidden}
     let profile='Quietly Refined';if(answers.mood==='dramatic'||answers.scale==='statement')profile='Boldly Expressive';else if(answers.mood==='warm'||answers.style==='rustic')profile='Warm Naturalist';else if(answers.mood==='bright'||answers.style==='coastal')profile='Open & Airy';else if(answers.direction==='wildlife')profile='Nature with Character';else if(answers.direction==='statement'||answers.mood==='personal')profile='Collected Storyteller';
     document.getElementById('profileName').textContent=profile+'.';document.getElementById('profileMood').textContent=moodMap[answers.mood]||'Balanced & Natural';document.getElementById('profileSize').textContent=sizeGuidance(top3[0]);document.getElementById('profileFrame').textContent=chosenFrame(top3[0]);document.getElementById('profilePlacement').textContent=placementText(top3[0]);const topMeasurement=measurementSummary(top3[0]);document.getElementById('profileMeasurement').textContent=topMeasurement.title;const primaryTip=designerTip(top3[0]);document.getElementById('profileDesignerTipTitle').textContent=primaryTip.title;document.getElementById('profileDesignerTipText').textContent=primaryTip.text;
     document.getElementById('profileIntro').textContent=`Your answers point toward ${(moodMap[answers.mood]||'balanced and natural').toLowerCase()} artwork with ${answers.scale==='statement'?'strong visual presence':'a considered residential presence'}. These three pieces scored highest across the details you selected.`;syncConsultationFields();
-    const labels=['Top Recommendation','Strong Alternative','Bolder Direction'];
-    const percentages=top3.map((a,i)=>i===0?96:resultPercent(a.score,93,i===1?86:82));
+    const labels=['Best Match','Strong Alternative','Another Direction'];
     document.getElementById('recommendations').innerHTML=top3.map((a,i)=>{
-      const pct=percentages[i];
       const presentation=presentationFor(a);
       const reasons=matchReasons(a);
-      return `<article class="result-card"><div class="art-placeholder"><img data-art-image="${a.image}" alt="${a.title}" loading="lazy" decoding="async"><span class="match">${pct}% Match</span></div><div class="result-body"><p class="result-label">${labels[i]} · ${a.group}</p><h3 class="result-title">${a.title}</h3><p class="result-reason">${a.reason}</p><div class="match-explanation"><p class="match-explanation-title">Why this works in your room</p><ul>${reasons.map(reason=>`<li>${reason}</li>`).join('')}</ul></div><div class="result-specs"><span><strong>Recommended artwork size:</strong> ${sizeGuidance(a)}</span><span><strong>Placement:</strong> ${placementText(a)}</span></div><div class="measurement-summary"><strong>${measurementSummary(a).title}</strong><span>${measurementSummary(a).detail}</span>${measurementSummary(a).fill?`<div class="wall-fill-meter" aria-label="${measurementSummary(a).fill}% width"><i style="width:${Math.min(measurementSummary(a).fill,100)}%"></i></div>`:''}</div><div class="designer-tip"><span class="designer-tip-kicker">Designer Tip</span><strong>${designerTip(a).title}</strong><p>${designerTip(a).text}</p></div><div class="presentation-box"><p class="presentation-kicker">Recommended Presentation</p><h4 class="presentation-title">${presentation.best}</h4><div class="presentation-lines"><span><strong>Configuration:</strong> ${presentation.details}</span><span><strong>Strong alternative:</strong> ${presentation.alternate}</span></div></div><div class="result-actions"><button class="btn ${i===0?'btn-solid':'btn-out'} room-preview-trigger" type="button" data-art-title="${a.title}" data-art-image="${a.image}" data-art-url="${a.url}">See This in My Room</button><a class="btn btn-out" href="${a.url}" target="_blank" rel="noopener">View Current Options & Price</a></div></div></article>`;
+      const frameDirection=presentation.best==='Framed Print'?presentation.details.split(', 2-inch')[0]:'Frameless';
+      return `<article class="result-card"><div class="art-placeholder"><img data-art-image="${a.image}" alt="${a.title}" loading="lazy" decoding="async"><span class="match">${labels[i]}</span></div><div class="result-body"><p class="result-label">${a.group}</p><h3 class="result-title">${a.title}</h3><p class="result-reason">${a.reason}</p><div class="result-specs"><span><strong>Suggested size:</strong> ${sizeGuidance(a)} in</span><span><strong>Presentation:</strong> ${presentation.best}</span><span><strong>Frame:</strong> ${frameDirection}</span></div><div class="result-actions"><button class="btn btn-out room-preview-trigger" type="button" data-art-title="${a.title}" data-art-image="${a.image}" data-art-url="${a.url}" data-frame="${frameDirection}">See This in My Room</button><a class="btn btn-solid" href="${a.url}" target="_blank" rel="noopener">View Sizes &amp; Prices</a></div><details class="result-details"><summary>Why it works &amp; design guidance</summary><div class="match-explanation"><p class="match-explanation-title">Why this works in your room</p><ul>${reasons.map(reason=>`<li>${reason}</li>`).join('')}</ul></div><div class="measurement-summary"><strong>${measurementSummary(a).title}</strong><span>${measurementSummary(a).detail}</span></div><div class="designer-tip"><span class="designer-tip-kicker">Designer Tip</span><strong>${designerTip(a).title}</strong><p>${designerTip(a).text}</p></div><div class="presentation-box"><h4 class="presentation-title">${presentation.best}</h4><div class="presentation-lines"><span><strong>Configuration:</strong> ${presentation.details}</span><span><strong>Alternative:</strong> ${presentation.alternate}</span></div></div></details></div></article>`;
     }).join('');
     wireArtworkImages(document.getElementById('recommendations'));
-    buildPrintableReport(top3,labels,percentages);
+    buildPrintableReport(top3,labels);
   }
   render();
 })();
@@ -1205,6 +1255,9 @@ body.preview-open{overflow:hidden}
   const save=document.getElementById('previewSave');
   const purchase=document.getElementById('previewPurchase');
   const sharePreviewBtn=document.getElementById('sharePreviewBtn'),copyArtworkLinkBtn=document.getElementById('copyArtworkLinkBtn'),emailPreviewBtn=document.getElementById('emailPreviewBtn'),shareStatus=document.getElementById('shareStatus');
+  const demoImage=new Image();demoImage.src='art-advisor-demo-room.webp';
+  function track(name,params={}){if(typeof gtag==='function')gtag('event',name,{source_page:location.pathname,...params});}
+  let trigger=null;
   let currentPreviewArtwork={title:'',url:''};
   let x=50,y=36,dragging=false,offsetX=0,offsetY=0,roomUrl='',roomImage=null;
 
@@ -1242,26 +1295,27 @@ body.preview-open{overflow:hidden}
   }
 
   function openPreview(button){
+    trigger=button;
     title.textContent=button.dataset.artTitle||'Artwork recommendation';
     purchase.href=button.dataset.artUrl||'https://dansproul.com';
     currentPreviewArtwork={title:title.textContent,url:purchase.href};
     shareStatus.textContent='';
     resetPosition();
-    frameStyle.value='black';
-    mat.checked=true;
+    const recommended=(button.dataset.frame||'').toLowerCase();frameStyle.value=recommended.includes('frameless')?'frameless':recommended.includes('oak')||recommended.includes('maple')?'oak':recommended.includes('walnut')?'walnut':'black';
+    mat.checked=frameStyle.value!=='frameless';
     updateFrame();
     status.textContent='Loading the selected artwork…';
     loadArt(button.dataset.artImage||'');
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.classList.add('preview-open');
-    close.focus();
+    close.focus();track('room_preview_open',{artwork_title:title.textContent});
   }
 
   function closePreview(){
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden','true');
-    document.body.classList.remove('preview-open');
+    document.body.classList.remove('preview-open');trigger?.focus();
   }
 
   function updateFrame(){
@@ -1288,19 +1342,20 @@ body.preview-open{overflow:hidden}
     if(!file.type.startsWith('image/')){status.textContent='Please choose a JPG, PNG, or WebP room photo.';return}
     if(roomUrl)URL.revokeObjectURL(roomUrl);
     roomUrl=URL.createObjectURL(file);
-    const uploaded=new Image();
+    const uploaded=new Image(),thisUrl=roomUrl;
     uploaded.onload=()=>{
+      if(roomUrl!==thisUrl)return;
       roomImage=uploaded;
       stage.style.backgroundImage=`url("${roomUrl}")`;
       stage.classList.add('has-photo');
-      status.textContent='Room photo added. Drag the artwork, adjust its size, then save your preview.';
+      status.textContent='Room photo added. Drag the artwork, adjust its size, then save your preview.';track('room_preview_photo_added',{artwork_title:title.textContent});
     };
-    uploaded.onerror=()=>{status.textContent='That room photo could not be opened. Please try another image.';};
+    uploaded.onerror=()=>{if(roomUrl!==thisUrl)return;status.textContent='That room photo could not be opened. Please try another image.';};
     uploaded.src=roomUrl;
   });
 
   demo.addEventListener('click',()=>{
-    roomImage=null;
+    if(roomUrl){URL.revokeObjectURL(roomUrl);roomUrl='';}input.value='';roomImage=null;
     stage.style.backgroundImage='';
     stage.classList.remove('has-photo');
     status.textContent='Demo room active. You can save this sample or upload your own room.';
@@ -1325,6 +1380,7 @@ body.preview-open{overflow:hidden}
     return {x:(event.clientX-r.left)/r.width*100,y:(event.clientY-r.top)/r.height*100};
   }
 
+  overlay.addEventListener('keydown',event=>{const d={ArrowLeft:[-2,0],ArrowRight:[2,0],ArrowUp:[0,-2],ArrowDown:[0,2]}[event.key];if(!d)return;event.preventDefault();x=Math.max(5,Math.min(95,x+d[0]));y=Math.max(5,Math.min(88,y+d[1]));position();});
   overlay.addEventListener('pointerdown',event=>{
     const p=point(event);
     dragging=true;
@@ -1362,56 +1418,6 @@ body.preview-open{overflow:hidden}
     context.drawImage(image,sx,sy,sw,sh,0,0,width,height);
   }
 
-  function roundedPath(context,xPos,yPos,width,height,radius){
-    const r=Math.min(radius,width/2,height/2);
-    context.beginPath();
-    context.moveTo(xPos+r,yPos);
-    context.lineTo(xPos+width-r,yPos);
-    context.quadraticCurveTo(xPos+width,yPos,xPos+width,yPos+r);
-    context.lineTo(xPos+width,yPos+height-r);
-    context.quadraticCurveTo(xPos+width,yPos+height,xPos+width-r,yPos+height);
-    context.lineTo(xPos+r,yPos+height);
-    context.quadraticCurveTo(xPos,yPos+height,xPos,yPos+height-r);
-    context.lineTo(xPos,yPos+r);
-    context.quadraticCurveTo(xPos,yPos,xPos+r,yPos);
-    context.closePath();
-  }
-
-  function drawDemoToCanvas(context,width,height){
-    const wall=context.createLinearGradient(0,0,0,height*.72);
-    wall.addColorStop(0,'#ddd6cc');
-    wall.addColorStop(1,'#c9beb0');
-    context.fillStyle=wall;
-    context.fillRect(0,0,width,height*.72);
-
-    context.fillStyle='#9c7e64';
-    context.fillRect(0,height*.72,width,height*.28);
-
-    context.fillStyle='rgba(255,255,255,.24)';
-    context.fillRect(width*.08,height*.12,width*.2,height*.42);
-    context.strokeStyle='rgba(98,81,65,.23)';
-    context.lineWidth=Math.max(5,width*.006);
-    context.strokeRect(width*.08,height*.12,width*.2,height*.42);
-    context.beginPath();
-    context.moveTo(width*.18,height*.12);
-    context.lineTo(width*.18,height*.54);
-    context.moveTo(width*.08,height*.33);
-    context.lineTo(width*.28,height*.33);
-    context.stroke();
-
-    context.fillStyle='#82766b';
-    roundedPath(context,width*.22,height*.67,width*.58,height*.18,width*.022);
-    context.fill();
-    context.fillStyle='#998d81';
-    roundedPath(context,width*.25,height*.62,width*.52,height*.13,width*.02);
-    context.fill();
-
-    context.fillStyle='rgba(35,25,18,.15)';
-    context.beginPath();
-    context.ellipse(width*.51,height*.88,width*.3,height*.05,0,0,Math.PI*2);
-    context.fill();
-  }
-
   function frameGradient(context,style,xPos,yPos,width,height){
     const gradient=context.createLinearGradient(xPos,yPos,xPos+width,yPos+height);
     if(style==='oak'){
@@ -1436,34 +1442,22 @@ body.preview-open{overflow:hidden}
       return;
     }
 
+    if(!roomImage&&(!demoImage.complete||!demoImage.naturalWidth)){status.textContent='The demo room is still loading. Please try again in a moment.';return;}
     const exportCanvas=document.createElement('canvas');
     exportCanvas.width=1600;
-    exportCanvas.height=1029;
+    exportCanvas.height=Math.round(exportCanvas.width*stage.clientHeight/stage.clientWidth);
     const context=exportCanvas.getContext('2d');
 
     if(roomImage)drawCoverToCanvas(context,roomImage,exportCanvas.width,exportCanvas.height);
-    else drawDemoToCanvas(context,exportCanvas.width,exportCanvas.height);
+    else drawCoverToCanvas(context,demoImage,exportCanvas.width,exportCanvas.height);
 
-    const artRatio=art.naturalWidth/art.naturalHeight;
-    let artWidth=exportCanvas.width*(Number(scale.value)/100);
-    let artHeight=artWidth/artRatio;
-    const maxHeight=exportCanvas.height*.62;
-    if(artHeight>maxHeight){
-      artHeight=maxHeight;
-      artWidth=artHeight*artRatio;
-    }
-
-    const centerX=exportCanvas.width*(x/100);
-    const centerY=exportCanvas.height*(y/100);
-    const selectedFrame=frameStyle.value;
-    const frameless=selectedFrame==='frameless';
-    const frameThickness=frameless?0:Math.max(14,artWidth*.035);
-    const matThickness=(!frameless&&mat.checked)?Math.max(32,artWidth*.085):0;
-    const total=frameThickness+matThickness;
-    const outerX=centerX-artWidth/2-total;
-    const outerY=centerY-artHeight/2-total;
-    const outerWidth=artWidth+total*2;
-    const outerHeight=artHeight+total*2;
+    const stageRect=stage.getBoundingClientRect(),artRect=art.getBoundingClientRect(),frameRect=frame.getBoundingClientRect(),matRect=artMat.getBoundingClientRect();
+    const sx=exportCanvas.width/stage.clientWidth,sy=exportCanvas.height/stage.clientHeight;
+    const originX=stageRect.left+stage.clientLeft,originY=stageRect.top+stage.clientTop;
+    const artWidth=artRect.width*sx,artHeight=artRect.height*sy;
+    const centerX=(artRect.left-originX+artRect.width/2)*sx,centerY=(artRect.top-originY+artRect.height/2)*sy;
+    const selectedFrame=frameStyle.value,frameless=selectedFrame==='frameless';
+    const outerX=(frameRect.left-originX)*sx,outerY=(frameRect.top-originY)*sy,outerWidth=frameRect.width*sx,outerHeight=frameRect.height*sy;
 
     context.save();
     context.shadowColor='rgba(0,0,0,.42)';
@@ -1480,10 +1474,7 @@ body.preview-open{overflow:hidden}
     context.restore();
 
     if(!frameless&&mat.checked){
-      const matX=centerX-artWidth/2-matThickness;
-      const matY=centerY-artHeight/2-matThickness;
-      const matWidth=artWidth+matThickness*2;
-      const matHeight=artHeight+matThickness*2;
+      const matX=(matRect.left-originX)*sx,matY=(matRect.top-originY)*sy,matWidth=matRect.width*sx,matHeight=matRect.height*sy;
       const matGradient=context.createLinearGradient(matX,matY,matX+matWidth,matY+matHeight);
       matGradient.addColorStop(0,'#fffefa');
       matGradient.addColorStop(.5,'#f1ede5');
@@ -1522,7 +1513,7 @@ body.preview-open{overflow:hidden}
       link.click();
       link.remove();
       setTimeout(()=>URL.revokeObjectURL(url),1200);
-      status.textContent='Your room preview has been saved to your device.';
+      status.textContent='Your room preview download has been created.';track('room_preview_save',{artwork_title:title.textContent,room_type:roomImage?'uploaded':'demo'});
     },'image/jpeg',.93);
   }
 
@@ -1579,6 +1570,7 @@ body.preview-open{overflow:hidden}
 
     // Individual artwork / print clicks.
     if (lowerHref.includes('dansproul.com/featured/')) {
+      sendEvent('art_advisor_purchase_click',{link_url:href,link_text:text});
       sendEvent('view_print', {
         link_url: href,
         link_text: text
@@ -1612,52 +1604,7 @@ body.preview-open{overflow:hidden}
     }
   });
 
-  // Art Advisor-specific engagement.
-  const recommendations = document.getElementById('recommendations');
-  const nextBtn = document.getElementById('nextBtn');
-  const saveReportBtn = document.getElementById('saveReportBtn');
-  const consultationForm = document.getElementById('consultationForm');
 
-  if (nextBtn) {
-    nextBtn.addEventListener('click', function(){
-      if ((nextBtn.textContent || '').trim().toLowerCase().includes('see my recommendations')) {
-        setTimeout(function(){
-          if (document.getElementById('results')?.classList.contains('visible')) {
-            sendEvent('art_advisor_complete');
-          }
-        }, 250);
-      }
-    });
-  }
-
-  document.addEventListener('click', function(event){
-    const previewButton = event.target.closest('.room-preview-trigger');
-    if (previewButton) {
-      sendEvent('room_preview_open', {
-        artwork_title: previewButton.dataset.artTitle || ''
-      });
-    }
-
-    if (event.target.closest('#previewSave')) {
-      sendEvent('room_preview_save', {
-        artwork_title: document.getElementById('previewArtworkTitle')?.textContent || ''
-      });
-    }
-
-    if (event.target.closest('#saveReportBtn')) {
-      sendEvent('recommendation_report_save');
-    }
-  });
-
-  if (consultationForm) {
-    consultationForm.addEventListener('submit', function(){
-      if (!consultationForm.checkValidity()) return;
-      sendEvent('project_inquiry', {
-        method: 'art_advisor_form',
-        artwork_title: document.getElementById('consultArtwork')?.value || ''
-      });
-    });
-  }
 })();
 </script>
 
