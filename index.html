@@ -595,117 +595,159 @@
 
 /* ── HOMEPAGE ART ADVISOR GATEWAY ───────────────────────────── */
 .art-advisor-home{
-  background:
-    radial-gradient(circle at 82% 18%,rgba(199,164,90,.12),transparent 34%),
-    #17130f;
-  border-top:1px solid rgba(195,158,83,.18);
-  border-bottom:1px solid rgba(195,158,83,.18);
-  padding:clamp(58px,7vw,92px) clamp(22px,6vw,76px);
+  background:radial-gradient(circle at 82% 18%,rgba(199,164,90,.12),transparent 38%),#17130f;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:clamp(48px,6vw,82px) clamp(22px,6vw,76px);
 }
 .art-advisor-home-inner{
   max-width:1280px;
   margin:0 auto;
   display:grid;
-  grid-template-columns:minmax(0,1.03fr) minmax(420px,.97fr);
-  gap:clamp(34px,5vw,74px);
+  grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+  gap:clamp(28px,5vw,68px);
   align-items:center;
 }
+.art-advisor-home-copy{min-width:0}
 .art-advisor-home-copy h2{
-  max-width:690px;
-  font-size:clamp(38px,5.4vw,70px);
+  max-width:650px;
+  font-size:clamp(38px,4.7vw,64px);
 }
-.art-advisor-home-copy > p:not(.eyebrow):not(.art-advisor-reassurance){
-  max-width:700px;
-  margin-top:20px;
+.art-advisor-home-copy .art-advisor-lead{
+  margin-top:18px;
   color:var(--cream-soft);
-  font-size:15px;
-  line-height:1.9;
+  font-size:16px;
+  line-height:1.8;
 }
-.art-advisor-reassurance{
-  margin-top:17px;
-  color:var(--cream-faint);
-  font-size:10px;
-  line-height:1.65;
-  letter-spacing:.16em;
-  text-transform:uppercase;
-}
-.art-advisor-feature-grid{
+.art-advisor-benefits{
   display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:1px;
-  background:var(--line);
-  border:1px solid var(--line);
+  gap:10px;
+  margin:22px 0 0;
+  padding:0;
+  list-style:none;
 }
-.art-advisor-feature{
-  min-height:175px;
-  padding:24px;
-  background:rgba(31,26,20,.96);
+.art-advisor-benefits li{
+  position:relative;
+  padding-left:21px;
+  color:var(--paper);
+  font-size:14px;
+  line-height:1.5;
 }
-.art-advisor-feature span{
-  display:block;
-  margin-bottom:12px;
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:.25em;
-  text-transform:uppercase;
+.art-advisor-benefits li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.57em;
+  width:7px;
+  height:7px;
+  border:1px solid var(--gold);
+  transform:rotate(45deg);
 }
-.art-advisor-feature h3{
-  margin-bottom:10px;
-  color:var(--cream);
-  font-size:28px;
+.art-advisor-home-copy .btns{align-items:center;margin-top:25px}
+.art-advisor-home-copy .btn.primary{
+  min-height:50px;
+  font-size:11px;
+  letter-spacing:.12em;
+  font-weight:600;
 }
-.art-advisor-feature p{
+.art-advisor-secondary{
   color:var(--cream-soft);
-  font-size:12.5px;
-  line-height:1.7;
+  text-underline-offset:4px;
+  font-size:13px;
+  line-height:1.5;
 }
-@media(max-width:1040px){
-  .art-advisor-home-inner{grid-template-columns:1fr}
-  .art-advisor-feature-grid{max-width:780px}
+.art-advisor-secondary:hover{color:var(--gold-light)}
+.art-advisor-home-copy .art-advisor-reassurance{
+  margin-top:15px;
+  color:var(--cream-soft);
+  font-size:12px;
+  line-height:1.55;
+  letter-spacing:.02em;
+}
+.art-advisor-visual{
+  margin:0;
+  overflow:hidden;
+  min-width:0;
+  border:1px solid var(--line-strong);
+  background:var(--deep);
+}
+.art-advisor-visual-link{
+  display:block;
+  position:relative;
+  overflow:hidden;
+}
+.art-advisor-visual-link img{
+  width:100%;
+  aspect-ratio:5/4;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .35s ease;
+}
+.art-advisor-visual-link:hover img{transform:scale(1.025)}
+.art-advisor-visual-link:focus-visible,.art-advisor-home-copy a:focus-visible{
+  outline:2px solid var(--gold-light);
+  outline-offset:3px;
+}
+.art-advisor-visual-link:focus-visible{outline-offset:-4px}
+.art-advisor-visual figcaption{
+  padding:18px 20px 20px;
+}
+.art-advisor-visual-label{
+  color:var(--gold-light);
+  font-size:10px;
+  font-weight:500;
+  text-transform:uppercase;
+  letter-spacing:.15em;
+}
+.art-advisor-example-specs{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:12px;
+  gap:12px;
+}
+.art-advisor-example-specs div{min-width:0}
+.art-advisor-example-specs div+div{
+  border-left:1px solid var(--line);
+  padding-left:12px;
+}
+.art-advisor-example-specs span,.art-advisor-example-specs strong{display:block}
+.art-advisor-example-specs span{
+  color:var(--cream-soft);
+  font-size:11px;
+  line-height:1.4;
+}
+.art-advisor-example-specs strong{
+  color:var(--cream);
+  margin-top:3px;
+  font-size:13px;
+  font-weight:500;
+  line-height:1.4;
+}
+@media(max-width:900px){
+  .art-advisor-home-inner{grid-template-columns:1fr;max-width:720px}
+  .art-advisor-home-copy h2{font-size:clamp(36px,6vw,54px)}
 }
 @media(max-width:680px){
-  .art-advisor-home{padding:42px 22px!important}
-  .art-advisor-home-inner{gap:24px!important}
-  .art-advisor-home-copy h2{
-    font-size:clamp(1.8rem,7.3vw,2.45rem)!important;
-    line-height:1.05!important;
-  }
-  .art-advisor-home-copy > p:not(.eyebrow):not(.art-advisor-reassurance){
-    margin-top:14px!important;
-    font-size:13.5px!important;
-    line-height:1.6!important;
-  }
-  .art-advisor-reassurance{
-    margin-top:14px!important;
-    font-size:8px!important;
-    line-height:1.5!important;
-    letter-spacing:.12em!important;
-  }
-  .art-advisor-feature-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  }
-  .art-advisor-feature{
-    min-height:138px!important;
-    padding:15px!important;
-  }
-  .art-advisor-feature span{
-    margin-bottom:8px!important;
-    font-size:7.5px!important;
-    letter-spacing:.16em!important;
-  }
-  .art-advisor-feature h3{
-    margin-bottom:7px!important;
-    font-size:1.18rem!important;
-    line-height:1.05!important;
-  }
-  .art-advisor-feature p{
-    font-size:11.5px!important;
-    line-height:1.5!important;
-  }
+  .art-advisor-home{padding:38px 22px!important}
+  .art-advisor-home-inner{gap:20px!important}
+  .art-advisor-home-copy h2{font-size:clamp(1.9rem,7.6vw,2.5rem)!important;line-height:1.08!important}
+  .art-advisor-home-copy .art-advisor-lead{margin-top:12px!important;font-size:14px!important;line-height:1.6!important}
+  .art-advisor-benefits{gap:6px;margin-top:14px}
+  .art-advisor-benefits li{font-size:13px}
+  .art-advisor-home-copy .btns{gap:11px!important;margin-top:18px!important}
+  .art-advisor-home-copy .btn.primary{min-height:46px!important;letter-spacing:.12em!important}
+  .art-advisor-secondary{font-size:12px}
+  .art-advisor-home-copy .art-advisor-reassurance{margin-top:10px!important;font-size:11px!important;line-height:1.5!important}
+  .art-advisor-visual figcaption{padding:14px}
+  .art-advisor-example-specs{gap:8px;margin-top:10px}
+  .art-advisor-example-specs div+div{padding-left:8px}
+  .art-advisor-visual-label{font-size:9px}
+  .art-advisor-example-specs span{font-size:10px}
+  .art-advisor-example-specs strong{font-size:12px}
 }
-@media(max-width:430px){
-  .art-advisor-feature-grid{grid-template-columns:1fr!important}
-  .art-advisor-feature{min-height:auto!important}
+@media(prefers-reduced-motion:reduce){
+  .art-advisor-visual-link img{transition:none}
+  .art-advisor-visual-link:hover img{transform:none}
 }
 
 
@@ -2762,41 +2804,37 @@
   </section>
 
 
-  <section class="art-advisor-home" id="art-advisor">
+  <section class="art-advisor-home" id="art-advisor" aria-labelledby="art-advisor-home-title">
     <div class="art-advisor-home-inner">
       <div class="art-advisor-home-copy">
         <p class="eyebrow">Complimentary Art Advisor</p>
-        <h2>Find artwork that feels <em>right for your room.</em></h2>
-        <p>Created by Ohio fine-art photographer Dan Sproul, this free tool helps homeowners and design professionals choose artwork based on room style, color palette, wall dimensions, mood, and placement. Recommendations include suggested sizing, framing, designer guidance, and an optional room preview.</p>
+        <h2 id="art-advisor-home-title">Find the right art.<br><em>See it in your room.</em></h2>
+        <p class="art-advisor-lead">Answer seven questions about your space to discover artwork by Dan Sproul that fits your style, color palette, and wall dimensions.</p>
+        <ul class="art-advisor-benefits">
+          <li>Get personalized artwork, size and framing recommendations.</li>
+          <li>Preview the artwork in a photo of your own room.</li>
+          <li>Ask Dan directly for help with your final selection.</li>
+        </ul>
         <div class="btns">
-          <a class="btn primary" href="art-advisor.html">Start My Art Consultation</a>
-          <a class="btn" href="in-your-space.html">See Artwork in Real Rooms</a>
+          <a class="btn primary" href="art-advisor.html" data-home-advisor-entry="visual_feature_cta">Find Art for My Room</a>
+          <a class="art-advisor-secondary" href="in-your-space.html">See more room examples</a>
         </div>
-        <p class="art-advisor-reassurance">Free to use · No account required · Your room image remains private unless you choose to submit it</p>
+        <p class="art-advisor-reassurance">Free to use. No account required. Your room photo stays on your device unless you choose to share it.</p>
       </div>
 
-      <div class="art-advisor-feature-grid" aria-label="Art Advisor features">
-        <div class="art-advisor-feature">
-          <span>01 · Personalized</span>
-          <h3>Curated matches</h3>
-          <p>Receive artwork recommendations shaped by your room, style, palette, and desired atmosphere.</p>
-        </div>
-        <div class="art-advisor-feature">
-          <span>02 · Measured</span>
-          <h3>Size guidance</h3>
-          <p>Use wall and furniture measurements to estimate a more confident print size and visual presence.</p>
-        </div>
-        <div class="art-advisor-feature">
-          <span>03 · Visual</span>
-          <h3>Room preview</h3>
-          <p>Place a selected piece into your own room photo and compare scale, framing, and positioning.</p>
-        </div>
-        <div class="art-advisor-feature">
-          <span>04 · Personal help</span>
-          <h3>Ask Dan</h3>
-          <p>Send the completed room profile and recommendation directly to Dan for project-specific guidance.</p>
-        </div>
-      </div>
+      <figure class="art-advisor-visual">
+        <a class="art-advisor-visual-link" href="art-advisor.html" data-home-advisor-entry="visual_feature_image" aria-label="Try the Art Advisor and preview artwork in your own room">
+          <img src="warm%20modern%20living%20room%20mountain%20reflection%20mockup.jpg" alt="Room mockup featuring Dan Sproul's black-and-white mountain reflection photograph in a walnut frame above a cream sofa" width="2304" height="1856" loading="lazy" decoding="async">
+        </a>
+        <figcaption>
+          <span class="art-advisor-visual-label">Example room recommendation</span>
+          <div class="art-advisor-example-specs">
+            <div><span>Artwork</span><strong>Black &amp; white</strong></div>
+            <div><span>Frame</span><strong>Warm walnut</strong></div>
+            <div><span>Placement</span><strong>Above the sofa</strong></div>
+          </div>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -3501,6 +3539,18 @@ document.addEventListener('click',function(e){
       source_page:window.location.pathname
     });
   }
+});
+</script>
+
+<script>
+document.addEventListener('click',function(e){
+  const link=e.target.closest('[data-home-advisor-entry]');
+  if(!link || typeof gtag!=='function') return;
+  gtag('event','homepage_art_advisor_click',{
+    entry_point:link.getAttribute('data-home-advisor-entry'),
+    link_url:link.href,
+    source_page:window.location.pathname
+  });
 });
 </script>
 
