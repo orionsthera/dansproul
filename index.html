@@ -751,6 +751,13 @@
 }
 
 
+
+/* Art Advisor example video */
+.art-advisor-demo{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#15120e}
+.art-advisor-demo:focus-visible{outline:2px solid var(--gold-light);outline-offset:-3px}
+.art-advisor-demo-description{margin:10px 0 0;color:var(--cream-soft);font-size:14px;line-height:1.65;letter-spacing:.02em}
+.art-advisor-demo-cta{margin-top:18px;min-height:46px}
+
 /* FINAL HOMEPAGE FOOTER + MOBILE FIXES */
 .site-footer{
   display:block!important;
@@ -2823,16 +2830,17 @@
       </div>
 
       <figure class="art-advisor-visual">
-        <a class="art-advisor-visual-link" href="art-advisor.html" data-home-advisor-entry="visual_feature_image" aria-label="Try the Art Advisor and preview artwork in your own room">
-          <img src="warm%20modern%20living%20room%20mountain%20reflection%20mockup.jpg" alt="Room mockup featuring Dan Sproul's black-and-white mountain reflection photograph in a walnut frame above a cream sofa" width="2304" height="1856" loading="lazy" decoding="async">
-        </a>
+        <video class="art-advisor-demo" controls playsinline preload="none"
+          poster="art-advisor-demo-poster.jpg" width="1600" height="900"
+          aria-label="Art Advisor demonstration: choose your room, see recommendations, and preview a favorite"
+          aria-describedby="art-advisor-demo-description">
+          <source src="art-advisor-demo.mp4" type="video/mp4">
+          <p><a href="art-advisor-demo.mp4">Watch the Art Advisor demonstration</a> or <a href="art-advisor.html">find art for your room</a>.</p>
+        </video>
         <figcaption>
-          <span class="art-advisor-visual-label">Example room recommendation</span>
-          <div class="art-advisor-example-specs">
-            <div><span>Artwork</span><strong>Black &amp; white</strong></div>
-            <div><span>Frame</span><strong>Warm walnut</strong></div>
-            <div><span>Placement</span><strong>Above the sofa</strong></div>
-          </div>
+          <span class="art-advisor-visual-label">Watch a 25-second example</span>
+          <p id="art-advisor-demo-description" class="art-advisor-demo-description">Silent walkthrough with on-screen captions: choose your room, get artwork and sizing ideas, then preview a favorite in the demo room. Your recommendations depend on your answers.</p>
+          <a class="btn primary art-advisor-demo-cta" href="art-advisor.html" data-home-advisor-entry="demo_video_cta">Find Art for My Room</a>
         </figcaption>
       </figure>
     </div>
@@ -3554,5 +3562,17 @@ document.addEventListener('click',function(e){
 });
 </script>
 
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  const demo=document.querySelector('.art-advisor-demo');
+  if(!demo) return;
+  demo.addEventListener('play',function(){
+    if(typeof gtag==='function') gtag('event','homepage_art_advisor_demo_play',{source_page:window.location.pathname});
+  },{once:true});
+});
+</script>
+
 </body>
 </html>
+
